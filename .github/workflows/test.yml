@@ -1,0 +1,28 @@
+name: Test Lingua
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Audit the curriculum and check the generated indexes
+        run: |
+          cd Source
+          python3 Author/audit.py
+          python3 Author/coursemap.py
+          git diff --exit-code -- ../COVERAGE.tsv ../COURSE-MAP.md
+      - name: Build and run the isolated Swift tests
+        run: |
+          zsh Source/build.sh
+          codesign --verify --deep --strict --verbose=2 Lingua.app
+          diff -rq Source/Data Lingua.app/Contents/Resources/Data
+          Lingua.app/Contents/MacOS/Lingua --self-test
