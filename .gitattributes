@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.icns binary
+*.png binary
+Source/Data/*.json linguist-generated=true
+COVERAGE.tsv linguist-generated=true
+COURSE-MAP.md linguist-generated=true

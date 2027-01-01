@@ -1,0 +1,27 @@
+# Local builds and editors
+*.app/
+*.iconset/
+*.dSYM/
+.build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+._*
+__MACOSX/
+__pycache__/
+*.py[cod]
+.venv/
+# Study history, exports and private development files
+Backups/
+LinguaQA-*/
+Study*.json
+Legacy-*.json
+Lingua-progress*.json
+Lingua-words*.csv
+*.zip
+*.bundle
+.env*
+*.pem
+*.p12
+*.key

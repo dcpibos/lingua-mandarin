@@ -1,0 +1,102 @@
+LINGUA 2.0
+Mandarin for macOS · In development
+
+GET STARTED
+
+1. Follow README.md to build Lingua.app from source.
+   Quit any older copy of Lingua. Double-click the new Lingua.app in this
+   folder. It runs on Apple silicon with macOS 15 or later. You can also
+   copy that app to a separate folder without replacing your old copy.
+
+2. On Today, choose 15 min and Start listening. When you hear 你好, echo
+   the two beats. Choose Show how it sounds. The marks in nǐ hǎo show
+   the tones. Play both examples. Hide the text and choose the meaning
+   you heard. Use With help if you needed the model. The first sound
+   demonstration counts as help.
+
+3. Try all nine sound exercises. Then meet 你, 好, 你好, 我 and 吗. Use
+   Learn first for a new word. Play its example, hide it and try to say
+   what it means. Check your answer or choose from three meanings. To
+   build a greeting, choose 你 first, then 好. In 你好吗？ the final 吗
+   turns the greeting into a question. Answer aloud before checking.
+
+4. Try First introductions. Listen once before opening Pinyin & meaning.
+   Speak even if you can only say a few words. Compare a reply, choose a
+   rating and try the next turn. Use your own details if you like. The
+   example names, occupations, locations and money amounts are role-play.
+   An optional follow-up appears with the last main reply in some scenes.
+
+5. Pause whenever you need to. Today resumes at the current prompt.
+   Your last rating can be undone during the same practice session.
+   If you open another activity you can return to the previous one.
+   After quitting, re-enter any unfinished answer. Ratings persist.
+
+YOUR ROUTE
+
+Today plans a short or long practice. The minutes are estimates. Settings
+starts at five new senses per group and ten per day. Adjust either one.
+Allow more today lifts the cap until local midnight. Due reviews work
+across all lists. Choose Review only when reviews are waiting.
+
+Course → Learn follows HSK 1, HSK 2, the HSK 3 bridge, then a subtitle
+extension. Business is available separately. Use the Path menu to revisit
+a set. Next words follows the overall sequence. Read, Listen and Speak
+have separate review schedules. The subtitle extension includes slang,
+profanity and adult themes from screen dialogue.
+
+Sentence Builder has four workshops. Start with the frame, then try
+action chains, logic and time. Play the example, swap a chunk, fix a
+mistake, change the sentence and answer aloud. Hide the pronunciation
+on buttons in Settings when ready. Under Syllabus, browse by topic or
+level. A different sensible answer can be right. Compare it with the model.
+
+Course → Checkpoints combines an interval sample with sentence practice
+and a new story. For passage practice listen first, then choose Read if
+needed. Translation counts as help. Explore words after answering. A
+clean run on the full check earns the check mark. It does not certify
+every word. There are separate checks for each HSK level. For a complete
+rank interval open Word list in the checkpoint and choose Practice list.
+
+Word Bank searches Chinese, English or pinyin. Try 女儿, daughter, nǚ’ér,
+nüer, nver or nv3er2. Tone numbers use 5 for a neutral syllable. Sort by
+Rank for subtitle order. Several senses can share a written rank. Open
+a result for the example, other readings, lesson and linked stories.
+
+When ready, try Course → Business → Practice amounts. Repeat the amount
+with its currency. 万 means 10,000 and 亿 means 100,000,000. In yuan,
+2,500万 is 25,000,000 and 2.5亿 is 250,000,000. The second is ten times
+the first. Follow with Two different numbers in Conversations.
+
+KEYBOARD
+
+Command + 1 through 7 selects a sidebar section. Escape pauses practice.
+Use the numbered keys on the tiles or choices. Delete takes back a tile.
+Return checks a full arrangement. Space reveals many models. After a
+reveal, 1 means Missed, 2 With help, 3 Recalled and 4 Easy. Command + Z
+undoes the last rating when Undo is available.
+
+SPEECH AND PRIVACY
+
+The app works offline. It uses the local mainland Mandarin Tingting
+voice. Turn on Slow audio for a second pass. If Tingting is missing,
+text and tone marks are available. Adding a macOS voice in Accessibility
+may require a one-time download. No microphone, login or subscription is
+needed. Speaking is self-rated. A machine voice can misread a character.
+Use the sentence and printed reading to distinguish meanings.
+
+PROGRESS AND RECOVERY
+
+On first launch with an old Study.json, Lingua verifies a separate backup
+before moving the records into Study-v2.json. It leaves Study.json intact.
+Settings → Show data folder opens the local LinguaMandarin folder. Use
+Back up now and Export progress before changing Macs. Restore accepts
+a valid progress JSON. It backs up the active save before replacement.
+Export vocabulary makes a UTF-8 CSV. Keep your exports private.
+
+If macOS will not launch the locally signed copy, use the included build
+instructions on your Mac. There is no need to change security settings.
+
+See VERIFICATION.md for coverage, test results and limitations.
+See COURSE-MAP.md for the lesson and syllabus index.
+See BUILD.md for rebuilding, review rules and recovery details.
+See SOURCES.md and Pypinyin-LICENSE.txt for credits.
