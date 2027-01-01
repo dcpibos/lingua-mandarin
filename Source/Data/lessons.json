@@ -1,0 +1,3940 @@
+[
+ {
+  "id": "H1-h146",
+  "group": "H1",
+  "title": "Greet someone",
+  "words": [
+   "h146",
+   "h71",
+   "h147",
+   "h221",
+   "h115"
+  ],
+  "drill": "unit-H1-greet-someone"
+ },
+ {
+  "id": "H1-h79",
+  "group": "H1",
+  "title": "Exchange names",
+  "words": [
+   "h79",
+   "h144",
+   "h91",
+   "h182",
+   "h128"
+  ],
+  "drill": "unit-H1-exchange-names"
+ },
+ {
+  "id": "H1-h188",
+  "group": "H1",
+  "title": "Meet a classmate",
+  "words": [
+   "h188",
+   "h13",
+   "h248",
+   "h107",
+   "h181"
+  ],
+  "drill": "unit-H1-meet-a-classmate"
+ },
+ {
+  "id": "H1-h241",
+  "group": "H1",
+  "title": "Be courteous",
+  "words": [
+   "h241",
+   "h14",
+   "h165",
+   "h271",
+   "h45"
+  ],
+  "drill": "unit-H1-be-courteous"
+ },
+ {
+  "id": "H1-h254",
+  "group": "H1",
+  "title": "Count to five",
+  "words": [
+   "h254",
+   "h49",
+   "h173",
+   "h198",
+   "h223"
+  ],
+  "drill": "unit-H1-count-to-five"
+ },
+ {
+  "id": "H1-h113",
+  "group": "H1",
+  "title": "Count to ten",
+  "words": [
+   "h113",
+   "h160",
+   "h2",
+   "h95",
+   "h184"
+  ],
+  "drill": "unit-H1-count-to-ten"
+ },
+ {
+  "id": "H1-h112",
+  "group": "H1",
+  "title": "Count people",
+  "words": [
+   "h112",
+   "h60",
+   "h111",
+   "h85",
+   "h170"
+  ],
+  "drill": "unit-H1-count-people"
+ },
+ {
+  "id": "H1-h263",
+  "group": "H1",
+  "title": "Introduce a friend",
+  "words": [
+   "h263",
+   "h122",
+   "h30",
+   "h86",
+   "h156"
+  ],
+  "drill": "unit-H1-introduce-a-friend"
+ },
+ {
+  "id": "H1-h200",
+  "group": "H1",
+  "title": "Who is with you?",
+  "words": [
+   "h200",
+   "h204",
+   "h222",
+   "h41",
+   "h78"
+  ],
+  "drill": "unit-H1-who-is-with-you"
+ },
+ {
+  "id": "H1-h3",
+  "group": "H1",
+  "title": "Introduce family",
+  "words": [
+   "h3",
+   "h114",
+   "h58",
+   "h92",
+   "h87"
+  ],
+  "drill": "unit-H1-introduce-family"
+ },
+ {
+  "id": "H1-h31",
+  "group": "H1",
+  "title": "Ask about siblings",
+  "words": [
+   "h31",
+   "h123",
+   "h48",
+   "h153",
+   "h68"
+  ],
+  "drill": "unit-H1-ask-about-siblings"
+ },
+ {
+  "id": "H1-h199",
+  "group": "H1",
+  "title": "Ask about age",
+  "words": [
+   "h199",
+   "h93",
+   "h104",
+   "h46",
+   "h180"
+  ],
+  "drill": "unit-H1-ask-about-age"
+ },
+ {
+  "id": "H1-h26",
+  "group": "H1",
+  "title": "Meet the group",
+  "words": [
+   "h26",
+   "h148",
+   "h201",
+   "h205",
+   "h124"
+  ],
+  "drill": "unit-H1-meet-the-group"
+ },
+ {
+  "id": "H1-h233",
+  "group": "H1",
+  "title": "Offer a drink",
+  "words": [
+   "h233",
+   "h77",
+   "h192",
+   "h17",
+   "h151"
+  ],
+  "drill": "ask-in-place"
+ },
+ {
+  "id": "H1-h21",
+  "group": "H1",
+  "title": "Share food",
+  "words": [
+   "h21",
+   "h50",
+   "h16",
+   "h72",
+   "h125"
+  ],
+  "drill": "unit-H1-share-food"
+ },
+ {
+  "id": "H1-h279",
+  "group": "H1",
+  "title": "Point out an item",
+  "words": [
+   "h279",
+   "h136",
+   "h131",
+   "h281",
+   "h138"
+  ],
+  "drill": "unit-H1-point-out-an-item"
+ },
+ {
+  "id": "H1-h159",
+  "group": "H1",
+  "title": "Choose a snack",
+  "words": [
+   "h159",
+   "h193",
+   "h8",
+   "h126",
+   "h84"
+  ],
+  "drill": "unit-H1-choose-a-snack"
+ },
+ {
+  "id": "H1-h116",
+  "group": "H1",
+  "title": "Make a purchase",
+  "words": [
+   "h116",
+   "h117",
+   "h47",
+   "h164",
+   "h105"
+  ],
+  "drill": "unit-H1-make-a-purchase"
+ },
+ {
+  "id": "H1-h65",
+  "group": "H1",
+  "title": "Ask about prices",
+  "words": [
+   "h65",
+   "h157",
+   "h206",
+   "h108",
+   "h268"
+  ],
+  "drill": "unit-H1-ask-about-prices"
+ },
+ {
+  "id": "H1-h167",
+  "group": "H1",
+  "title": "Find a place",
+  "words": [
+   "h167",
+   "h272",
+   "h134",
+   "h283",
+   "h140"
+  ],
+  "drill": "unit-H1-find-a-place"
+ },
+ {
+  "id": "H1-h106",
+  "group": "H1",
+  "title": "Return home",
+  "words": [
+   "h106",
+   "h81",
+   "h29",
+   "h294",
+   "h133"
+  ],
+  "drill": "unit-H1-return-home"
+ },
+ {
+  "id": "H1-h99",
+  "group": "H1",
+  "title": "Find the words",
+  "words": [
+   "h99",
+   "h190",
+   "h10",
+   "h296",
+   "h240"
+  ],
+  "drill": "possession"
+ },
+ {
+  "id": "H1-h94",
+  "group": "H1",
+  "title": "Plan the evening",
+  "words": [
+   "h94",
+   "h297",
+   "h130",
+   "h217",
+   "h299"
+  ],
+  "drill": "set-the-scene"
+ },
+ {
+  "id": "H1-h232",
+  "group": "H1",
+  "title": "Ask the time",
+  "words": [
+   "h232",
+   "h33",
+   "h55",
+   "h7",
+   "h56"
+  ],
+  "drill": "unit-H1-ask-the-time"
+ },
+ {
+  "id": "H1-h149",
+  "group": "H1",
+  "title": "Make a date",
+  "words": [
+   "h149",
+   "h269",
+   "h172",
+   "h76",
+   "h243"
+  ],
+  "drill": "unit-H1-make-a-date"
+ },
+ {
+  "id": "H1-h275",
+  "group": "H1",
+  "title": "Morning routine",
+  "words": [
+   "h275",
+   "h273",
+   "h161",
+   "h274",
+   "h5"
+  ],
+  "drill": "unit-H1-morning-routine"
+ },
+ {
+  "id": "H1-h178",
+  "group": "H1",
+  "title": "Plan meals",
+  "words": [
+   "h178",
+   "h229",
+   "h291",
+   "h224",
+   "h216"
+  ],
+  "drill": "unit-H1-plan-meals"
+ },
+ {
+  "id": "H1-h244",
+  "group": "H1",
+  "title": "Weekend plans",
+  "words": [
+   "h244",
+   "h245",
+   "h186",
+   "h185",
+   "h236"
+  ],
+  "drill": "unit-H1-weekend-plans"
+ },
+ {
+  "id": "H1-h209",
+  "group": "H1",
+  "title": "Talk about language",
+  "words": [
+   "h209",
+   "h196",
+   "h69",
+   "h290",
+   "h82"
+  ],
+  "drill": "unit-H1-talk-about-language"
+ },
+ {
+  "id": "H1-h250",
+  "group": "H1",
+  "title": "Read at school",
+  "words": [
+   "h250",
+   "h247",
+   "h42",
+   "h249",
+   "h70"
+  ],
+  "drill": "unit-H1-read-at-school"
+ },
+ {
+  "id": "H1-h179",
+  "group": "H1",
+  "title": "Going to class",
+  "words": [
+   "h179",
+   "h177",
+   "h228",
+   "h103",
+   "h211"
+  ],
+  "drill": "unit-H1-going-to-class"
+ },
+ {
+  "id": "H1-h237",
+  "group": "H1",
+  "title": "Compare schools",
+  "words": [
+   "h237",
+   "h238",
+   "h292",
+   "h293",
+   "h27"
+  ],
+  "drill": "unit-H1-compare-schools"
+ },
+ {
+  "id": "H1-h28",
+  "group": "H1",
+  "title": "Introduce your background",
+  "words": [
+   "h28",
+   "h289",
+   "h66",
+   "h171",
+   "h57"
+  ],
+  "drill": "unit-H1-introduce-your-background"
+ },
+ {
+  "id": "H1-h150",
+  "group": "H1",
+  "title": "A polite question",
+  "words": [
+   "h150",
+   "h231",
+   "h155",
+   "h166",
+   "h219"
+  ],
+  "drill": "unit-H1-a-polite-question"
+ },
+ {
+  "id": "H1-h220",
+  "group": "H1",
+  "title": "Ask for help",
+  "words": [
+   "h220",
+   "h288",
+   "h276",
+   "h102",
+   "h145"
+  ],
+  "drill": "unit-H1-ask-for-help"
+ },
+ {
+  "id": "H1-h63",
+  "group": "H1",
+  "title": "At work",
+  "words": [
+   "h63",
+   "h62",
+   "h176",
+   "h227",
+   "h118"
+  ],
+  "drill": "unit-H1-at-work"
+ },
+ {
+  "id": "H1-h34",
+  "group": "H1",
+  "title": "Make a call",
+  "words": [
+   "h34",
+   "h189",
+   "h24",
+   "h218",
+   "h278"
+  ],
+  "drill": "unit-H1-make-a-call"
+ },
+ {
+  "id": "H1-h120",
+  "group": "H1",
+  "title": "Smooth things over",
+  "words": [
+   "h120",
+   "h121",
+   "h187",
+   "h44",
+   "h257"
+  ],
+  "drill": "unit-H1-smooth-things-over"
+ },
+ {
+  "id": "H1-h246",
+  "group": "H1",
+  "title": "Take a break",
+  "words": [
+   "h246",
+   "h194",
+   "h195",
+   "h215",
+   "h207"
+  ],
+  "drill": "unit-H1-take-a-break"
+ },
+ {
+  "id": "H1-h12",
+  "group": "H1",
+  "title": "Feel better",
+  "words": [
+   "h12",
+   "h261",
+   "h260",
+   "h183",
+   "h100"
+  ],
+  "drill": "unit-H1-feel-better"
+ },
+ {
+  "id": "H1-h259",
+  "group": "H1",
+  "title": "Choose clothing",
+  "words": [
+   "h259",
+   "h23",
+   "h89",
+   "h158",
+   "h242"
+  ],
+  "drill": "unit-H1-choose-clothing"
+ },
+ {
+  "id": "H1-h25",
+  "group": "H1",
+  "title": "Small differences",
+  "words": [
+   "h25",
+   "h234",
+   "h239",
+   "h258",
+   "h256"
+  ],
+  "drill": "unit-H1-small-differences"
+ },
+ {
+  "id": "H1-h295",
+  "group": "H1",
+  "title": "Find a seat",
+  "words": [
+   "h295",
+   "h262",
+   "h253",
+   "h52",
+   "h9"
+  ],
+  "drill": "unit-H1-find-a-seat"
+ },
+ {
+  "id": "H1-h175",
+  "group": "H1",
+  "title": "Describe a position",
+  "words": [
+   "h175",
+   "h226",
+   "h110",
+   "h163",
+   "h80"
+  ],
+  "drill": "unit-H1-describe-a-position"
+ },
+ {
+  "id": "H1-h282",
+  "group": "H1",
+  "title": "Give directions",
+  "words": [
+   "h282",
+   "h139",
+   "h280",
+   "h137",
+   "h11"
+  ],
+  "drill": "unit-H1-give-directions"
+ },
+ {
+  "id": "H1-h174",
+  "group": "H1",
+  "title": "Find the shop",
+  "words": [
+   "h174",
+   "h39",
+   "h19",
+   "h191",
+   "h40"
+  ],
+  "drill": "unit-H1-find-the-shop"
+ },
+ {
+  "id": "H1-h51",
+  "group": "H1",
+  "title": "Order lunch",
+  "words": [
+   "h51",
+   "h90",
+   "h127",
+   "h300",
+   "h252"
+  ],
+  "drill": "unit-H1-order-lunch"
+ },
+ {
+  "id": "H1-h20",
+  "group": "H1",
+  "title": "Use transport",
+  "words": [
+   "h20",
+   "h97",
+   "h98",
+   "h298",
+   "h22"
+  ],
+  "drill": "unit-H1-use-transport"
+ },
+ {
+  "id": "H1-h168",
+  "group": "H1",
+  "title": "A trip next year",
+  "words": [
+   "h168",
+   "h129",
+   "h53",
+   "h83",
+   "h88"
+  ],
+  "drill": "unit-H1-a-trip-next-year"
+ },
+ {
+  "id": "H1-h119",
+  "group": "H1",
+  "title": "Meet the pets",
+  "words": [
+   "h119",
+   "h64",
+   "h287",
+   "h202",
+   "h203"
+  ],
+  "drill": "unit-H1-meet-the-pets"
+ },
+ {
+  "id": "H1-h208",
+  "group": "H1",
+  "title": "Talk about weather",
+  "words": [
+   "h208",
+   "h109",
+   "h169",
+   "h230",
+   "h251"
+  ],
+  "drill": "unit-H1-talk-about-weather"
+ },
+ {
+  "id": "H1-h212",
+  "group": "H1",
+  "title": "Look outside",
+  "words": [
+   "h212",
+   "h213",
+   "h267",
+   "h265",
+   "h277"
+  ],
+  "drill": "unit-H1-look-outside"
+ },
+ {
+  "id": "H1-h37",
+  "group": "H1",
+  "title": "A movie night",
+  "words": [
+   "h37",
+   "h38",
+   "h73",
+   "h101",
+   "h225"
+  ],
+  "drill": "unit-H1-a-movie-night"
+ },
+ {
+  "id": "H1-h59",
+  "group": "H1",
+  "title": "Play a song",
+  "words": [
+   "h59",
+   "h18",
+   "h74",
+   "h1",
+   "h285"
+  ],
+  "drill": "unit-H1-play-a-song"
+ },
+ {
+  "id": "H1-h36",
+  "group": "H1",
+  "title": "On screen",
+  "words": [
+   "h36",
+   "h35",
+   "h286",
+   "h210",
+   "h197"
+  ],
+  "drill": "unit-H1-on-screen"
+ },
+ {
+  "id": "H1-h4",
+  "group": "H1",
+  "title": "Make a suggestion",
+  "words": [
+   "h4",
+   "h214",
+   "h75",
+   "h270",
+   "h15"
+  ],
+  "drill": "unit-H1-make-a-suggestion"
+ },
+ {
+  "id": "H1-h284",
+  "group": "H1",
+  "title": "Choose a set",
+  "words": [
+   "h284",
+   "h141",
+   "h135",
+   "h132",
+   "h264"
+  ],
+  "drill": "unit-H1-choose-a-set"
+ },
+ {
+  "id": "H1-h96",
+  "group": "H1",
+  "title": "Share an opinion",
+  "words": [
+   "h96",
+   "h54",
+   "h67",
+   "h61",
+   "h255"
+  ],
+  "drill": "unit-H1-share-an-opinion"
+ },
+ {
+  "id": "H1-h6",
+  "group": "H1",
+  "title": "Larger numbers",
+  "words": [
+   "h6",
+   "h162",
+   "h32",
+   "h266",
+   "h43"
+  ],
+  "drill": "unit-H1-larger-numbers"
+ },
+ {
+  "id": "H1-h142",
+  "group": "H1",
+  "title": "People you know",
+  "words": [
+   "h142",
+   "h152",
+   "h143",
+   "h154",
+   "h235"
+  ],
+  "drill": "unit-H1-people-you-know"
+ },
+ {
+  "id": "H2-h464",
+  "group": "H2",
+  "title": "Get acquainted",
+  "words": [
+   "h464",
+   "h465",
+   "h369",
+   "h494",
+   "h454"
+  ],
+  "drill": "unit-H2-get-acquainted"
+ },
+ {
+  "id": "H2-h470",
+  "group": "H2",
+  "title": "Talk about family",
+  "words": [
+   "h470",
+   "h409",
+   "h487",
+   "h417",
+   "h461"
+  ],
+  "drill": "unit-H2-talk-about-family"
+ },
+ {
+  "id": "H2-h325",
+  "group": "H2",
+  "title": "Growing up",
+  "words": [
+   "h325",
+   "h462",
+   "h410",
+   "h412",
+   "h342"
+  ],
+  "drill": "unit-H2-growing-up"
+ },
+ {
+  "id": "H2-h435",
+  "group": "H2",
+  "title": "School supplies",
+  "words": [
+   "h435",
+   "h308",
+   "h310",
+   "h368",
+   "h304"
+  ],
+  "drill": "unit-H2-school-supplies"
+ },
+ {
+  "id": "H2-h379",
+  "group": "H2",
+  "title": "Season of exams",
+  "words": [
+   "h379",
+   "h380",
+   "h381",
+   "h442",
+   "h326"
+  ],
+  "drill": "unit-H2-season-of-exams"
+ },
+ {
+  "id": "H2-h322",
+  "group": "H2",
+  "title": "Explain a word",
+  "words": [
+   "h322",
+   "h474",
+   "h337",
+   "h367",
+   "h333"
+  ],
+  "drill": "unit-H2-explain-a-word"
+ },
+ {
+  "id": "H2-h480",
+  "group": "H2",
+  "title": "An interesting class",
+  "words": [
+   "h480",
+   "h398",
+   "h312",
+   "h498",
+   "h301"
+  ],
+  "drill": "unit-H2-an-interesting-class"
+ },
+ {
+  "id": "H2-h335",
+  "group": "H2",
+  "title": "Travel by subway",
+  "words": [
+   "h335",
+   "h315",
+   "h346",
+   "h486",
+   "h328"
+  ],
+  "drill": "unit-H2-travel-by-subway"
+ },
+ {
+  "id": "H2-h324",
+  "group": "H2",
+  "title": "Ask about the route",
+  "words": [
+   "h324",
+   "h451",
+   "h495",
+   "h496",
+   "h392"
+  ],
+  "drill": "unit-H2-ask-about-the-route"
+ },
+ {
+  "id": "H2-h499",
+  "group": "H2",
+  "title": "Turn a corner",
+  "words": [
+   "h499",
+   "h481",
+   "h500",
+   "h482",
+   "h413"
+  ],
+  "drill": "unit-H2-turn-a-corner"
+ },
+ {
+  "id": "H2-h389",
+  "group": "H2",
+  "title": "Compare distances",
+  "words": [
+   "h389",
+   "h373",
+   "h484",
+   "h309",
+   "h393"
+  ],
+  "drill": "unit-H2-compare-distances"
+ },
+ {
+  "id": "H2-h400",
+  "group": "H2",
+  "title": "Find the door",
+  "words": [
+   "h400",
+   "h401",
+   "h419",
+   "h356",
+   "h403"
+  ],
+  "drill": "unit-H2-find-the-door"
+ },
+ {
+  "id": "H2-h426",
+  "group": "H2",
+  "title": "Look around",
+  "words": [
+   "h426",
+   "h459",
+   "h390",
+   "h447",
+   "h391"
+  ],
+  "drill": "unit-H2-look-around"
+ },
+ {
+  "id": "H2-h370",
+  "group": "H2",
+  "title": "Come in",
+  "words": [
+   "h370",
+   "h371",
+   "h372",
+   "h316",
+   "h318"
+  ],
+  "drill": "unit-H2-come-in"
+ },
+ {
+  "id": "H2-h320",
+  "group": "H2",
+  "title": "Go out again",
+  "words": [
+   "h320",
+   "h319",
+   "h361",
+   "h362",
+   "h348"
+  ],
+  "drill": "unit-H2-go-out-again"
+ },
+ {
+  "id": "H2-h425",
+  "group": "H2",
+  "title": "Up and down",
+  "words": [
+   "h425",
+   "h427",
+   "h458",
+   "h460",
+   "h418"
+  ],
+  "drill": "unit-H2-up-and-down"
+ },
+ {
+  "id": "H2-h394",
+  "group": "H2",
+  "title": "Travel abroad",
+  "words": [
+   "h394",
+   "h317",
+   "h446",
+   "h363",
+   "h364"
+  ],
+  "drill": "unit-H2-travel-abroad"
+ },
+ {
+  "id": "H2-h375",
+  "group": "H2",
+  "title": "Book a room",
+  "words": [
+   "h375",
+   "h366",
+   "h321",
+   "h436",
+   "h457"
+  ],
+  "drill": "unit-H2-book-a-room"
+ },
+ {
+  "id": "H2-h305",
+  "group": "H2",
+  "title": "Ask for assistance",
+  "words": [
+   "h305",
+   "h306",
+   "h422",
+   "h405",
+   "h343"
+  ],
+  "drill": "unit-H2-ask-for-assistance"
+ },
+ {
+  "id": "H2-h378",
+  "group": "H2",
+  "title": "Describe a day",
+  "words": [
+   "h378",
+   "h386",
+   "h473",
+   "h491",
+   "h376"
+  ],
+  "drill": "unit-H2-describe-a-day"
+ },
+ {
+  "id": "H2-h382",
+  "group": "H2",
+  "title": "Consider options",
+  "words": [
+   "h382",
+   "h455",
+   "h493",
+   "h311",
+   "h313"
+  ],
+  "drill": "unit-H2-consider-options"
+ },
+ {
+  "id": "H2-h430",
+  "group": "H2",
+  "title": "Plan a party",
+  "words": [
+   "h430",
+   "h385",
+   "h437",
+   "h357",
+   "h358"
+  ],
+  "drill": "unit-H2-plan-a-party"
+ },
+ {
+  "id": "H2-h399",
+  "group": "H2",
+  "title": "Time and repetition",
+  "words": [
+   "h399",
+   "h374",
+   "h479",
+   "h323",
+   "h471"
+  ],
+  "drill": "unit-H2-time-and-repetition"
+ },
+ {
+  "id": "H2-h428",
+  "group": "H2",
+  "title": "Life online",
+  "words": [
+   "h428",
+   "h450",
+   "h329",
+   "h434",
+   "h330"
+  ],
+  "drill": "unit-H2-life-online"
+ },
+ {
+  "id": "H2-h302",
+  "group": "H2",
+  "title": "Talk about a hobby",
+  "words": [
+   "h302",
+   "h485",
+   "h404",
+   "h444",
+   "h359"
+  ],
+  "drill": "unit-H2-talk-about-a-hobby"
+ },
+ {
+  "id": "H2-h327",
+  "group": "H2",
+  "title": "Play a game",
+  "words": [
+   "h327",
+   "h441",
+   "h421",
+   "h387",
+   "h497"
+  ],
+  "drill": "unit-H2-play-a-game"
+ },
+ {
+  "id": "H2-h477",
+  "group": "H2",
+  "title": "Take a swim",
+  "words": [
+   "h477",
+   "h478",
+   "h414",
+   "h415",
+   "h338"
+  ],
+  "drill": "an-activity"
+ },
+ {
+  "id": "H2-h429",
+  "group": "H2",
+  "title": "Feeling tired",
+  "words": [
+   "h429",
+   "h388",
+   "h440",
+   "h445",
+   "h433"
+  ],
+  "drill": "unit-H2-feeling-tired"
+ },
+ {
+  "id": "H2-h468",
+  "group": "H2",
+  "title": "At the pharmacy",
+  "words": [
+   "h468",
+   "h469",
+   "h456",
+   "h467",
+   "h360"
+  ],
+  "drill": "unit-H2-at-the-pharmacy"
+ },
+ {
+  "id": "H2-h336",
+  "group": "H2",
+  "title": "Ordering dinner",
+  "words": [
+   "h336",
+   "h339",
+   "h423",
+   "h483",
+   "h443"
+  ],
+  "drill": "unit-H2-ordering-dinner"
+ },
+ {
+  "id": "H2-h352",
+  "group": "H2",
+  "title": "Which drink?",
+  "words": [
+   "h352",
+   "h377",
+   "h408",
+   "h354",
+   "h395"
+  ],
+  "drill": "unit-H2-which-drink"
+ },
+ {
+  "id": "H2-h466",
+  "group": "H2",
+  "title": "Pick a color",
+  "words": [
+   "h466",
+   "h355",
+   "h303",
+   "h353",
+   "h396"
+  ],
+  "drill": "unit-H2-pick-a-color"
+ },
+ {
+  "id": "H2-h424",
+  "group": "H2",
+  "title": "Shop together",
+  "words": [
+   "h424",
+   "h307",
+   "h383",
+   "h314",
+   "h344"
+  ],
+  "drill": "unit-H2-shop-together"
+ },
+ {
+  "id": "H2-h345",
+  "group": "H2",
+  "title": "A trip together",
+  "words": [
+   "h345",
+   "h472",
+   "h492",
+   "h416",
+   "h402"
+  ],
+  "drill": "unit-H2-a-trip-together"
+ },
+ {
+  "id": "H2-h453",
+  "group": "H2",
+  "title": "Ask why",
+  "words": [
+   "h453",
+   "h475",
+   "h439",
+   "h331",
+   "h438"
+  ],
+  "drill": "unit-H2-ask-why"
+ },
+ {
+  "id": "H2-h347",
+  "group": "H2",
+  "title": "Tell a story",
+  "words": [
+   "h347",
+   "h351",
+   "h350",
+   "h349",
+   "h490"
+  ],
+  "drill": "unit-H2-tell-a-story"
+ },
+ {
+  "id": "H2-h332",
+  "group": "H2",
+  "title": "How it happened",
+  "words": [
+   "h332",
+   "h384",
+   "h397",
+   "h463",
+   "h448"
+  ],
+  "drill": "unit-H2-how-it-happened"
+ },
+ {
+  "id": "H2-h488",
+  "group": "H2",
+  "title": "Degrees and comparisons",
+  "words": [
+   "h488",
+   "h406",
+   "h489",
+   "h407",
+   "h341"
+  ],
+  "drill": "unit-H2-degrees-and-comparisons"
+ },
+ {
+  "id": "H2-h476",
+  "group": "H2",
+  "title": "Watch the sky",
+  "words": [
+   "h476",
+   "h420",
+   "h340",
+   "h411",
+   "h334"
+  ],
+  "drill": "unit-H2-watch-the-sky"
+ },
+ {
+  "id": "H2-h365",
+  "group": "H2",
+  "title": "Remember the details",
+  "words": [
+   "h365",
+   "h452",
+   "h432",
+   "h431",
+   "h449"
+  ],
+  "drill": "unit-H2-remember-the-details"
+ },
+ {
+  "id": "H3-h501",
+  "group": "H3",
+  "title": "Talk with relatives · A",
+  "words": [
+   "h501",
+   "h841",
+   "h746",
+   "h574",
+   "h784"
+  ],
+  "drill": "unit-H3-h501"
+ },
+ {
+  "id": "H3-h631",
+  "group": "H3",
+  "title": "Talk with relatives · B",
+  "words": [
+   "h631",
+   "h711",
+   "h503",
+   "h713",
+   "h654"
+  ],
+  "drill": "unit-H3-h631"
+ },
+ {
+  "id": "H3-h827",
+  "group": "H3",
+  "title": "Describe a person · A",
+  "words": [
+   "h827",
+   "h502",
+   "h793",
+   "h840",
+   "h750"
+  ],
+  "drill": "unit-H3-h827"
+ },
+ {
+  "id": "H3-h861",
+  "group": "H3",
+  "title": "Describe a person · B",
+  "words": [
+   "h861",
+   "h896",
+   "h968",
+   "h775",
+   "h788"
+  ],
+  "drill": "unit-H3-h861"
+ },
+ {
+  "id": "H3-h774",
+  "group": "H3",
+  "title": "At a gathering · A",
+  "words": [
+   "h774",
+   "h787",
+   "h532",
+   "h962",
+   "h826"
+  ],
+  "drill": "unit-H3-h774"
+ },
+ {
+  "id": "H3-h814",
+  "group": "H3",
+  "title": "At a gathering · B",
+  "words": [
+   "h814",
+   "h736",
+   "h809",
+   "h1000",
+   "h677"
+  ],
+  "drill": "unit-H3-h814"
+ },
+ {
+  "id": "H3-h748",
+  "group": "H3",
+  "title": "A visit from a friend · A",
+  "words": [
+   "h748",
+   "h578",
+   "h743",
+   "h926",
+   "h701"
+  ],
+  "drill": "unit-H3-h748"
+ },
+ {
+  "id": "H3-h755",
+  "group": "H3",
+  "title": "A visit from a friend · B",
+  "words": [
+   "h755",
+   "h756",
+   "h857",
+   "h954",
+   "h953"
+  ],
+  "drill": "unit-H3-h755"
+ },
+ {
+  "id": "H3-h626",
+  "group": "H3",
+  "title": "Reassure someone · A",
+  "words": [
+   "h626",
+   "h579",
+   "h969",
+   "h691",
+   "h662"
+  ],
+  "drill": "unit-H3-h626"
+ },
+ {
+  "id": "H3-h790",
+  "group": "H3",
+  "title": "Reassure someone · B",
+  "words": [
+   "h790",
+   "h971",
+   "h655",
+   "h514",
+   "h970"
+  ],
+  "drill": "unit-H3-h790"
+ },
+ {
+  "id": "H3-h637",
+  "group": "H3",
+  "title": "Share a feeling · A",
+  "words": [
+   "h637",
+   "h902",
+   "h829",
+   "h779",
+   "h740"
+  ],
+  "drill": "unit-H3-h637"
+ },
+ {
+  "id": "H3-h729",
+  "group": "H3",
+  "title": "Share a feeling · B",
+  "words": [
+   "h729",
+   "h767",
+   "h639",
+   "h910",
+   "h888"
+  ],
+  "drill": "unit-H3-h729"
+ },
+ {
+  "id": "H3-h508",
+  "group": "H3",
+  "title": "Move to a new home · A",
+  "words": [
+   "h508",
+   "h509",
+   "h623",
+   "h897",
+   "h758"
+  ],
+  "drill": "unit-H3-h508"
+ },
+ {
+  "id": "H3-h549",
+  "group": "H3",
+  "title": "Move to a new home · B",
+  "words": [
+   "h549",
+   "h594",
+   "h761",
+   "h504",
+   "h679"
+  ],
+  "drill": "unit-H3-h549"
+ },
+ {
+  "id": "H3-h588",
+  "group": "H3",
+  "title": "Furnish a room · A",
+  "words": [
+   "h588",
+   "h536",
+   "h822",
+   "h739",
+   "h886"
+  ],
+  "drill": "unit-H3-h588"
+ },
+ {
+  "id": "H3-h879",
+  "group": "H3",
+  "title": "Furnish a room · B",
+  "words": [
+   "h879",
+   "h875",
+   "h589",
+   "h624",
+   "h982"
+  ],
+  "drill": "unit-H3-h879"
+ },
+ {
+  "id": "H3-h571",
+  "group": "H3",
+  "title": "Tidy up · A",
+  "words": [
+   "h571",
+   "h821",
+   "h636",
+   "h963",
+   "h887"
+  ],
+  "drill": "unit-H3-h571"
+ },
+ {
+  "id": "H3-h844",
+  "group": "H3",
+  "title": "Tidy up · B",
+  "words": [
+   "h844",
+   "h917",
+   "h916",
+   "h652",
+   "h506"
+  ],
+  "drill": "unit-H3-h844"
+ },
+ {
+  "id": "H3-h572",
+  "group": "H3",
+  "title": "Make plans · A",
+  "words": [
+   "h572",
+   "h724",
+   "h986",
+   "h696",
+   "h911"
+  ],
+  "drill": "unit-H3-h572"
+ },
+ {
+  "id": "H3-h647",
+  "group": "H3",
+  "title": "Make plans · B",
+  "words": [
+   "h647",
+   "h625",
+   "h957",
+   "h890",
+   "h813"
+  ],
+  "drill": "unit-H3-h647"
+ },
+ {
+  "id": "H3-h828",
+  "group": "H3",
+  "title": "A daily habit · A",
+  "words": [
+   "h828",
+   "h885",
+   "h795",
+   "h554",
+   "h555"
+  ],
+  "drill": "unit-H3-h828"
+ },
+ {
+  "id": "H3-h922",
+  "group": "H3",
+  "title": "A daily habit · B",
+  "words": [
+   "h922",
+   "h949",
+   "h993",
+   "h994",
+   "h928"
+  ],
+  "drill": "unit-H3-h922"
+ },
+ {
+  "id": "H3-h545",
+  "group": "H3",
+  "title": "Choose a meal · A",
+  "words": [
+   "h545",
+   "h866",
+   "h620",
+   "h515",
+   "h610"
+  ],
+  "drill": "unit-H3-h545"
+ },
+ {
+  "id": "H3-h734",
+  "group": "H3",
+  "title": "Choose a meal · B",
+  "words": [
+   "h734",
+   "h553",
+   "h905",
+   "h855",
+   "h695"
+  ],
+  "drill": "unit-H3-h734"
+ },
+ {
+  "id": "H3-h741",
+  "group": "H3",
+  "title": "At the table · A",
+  "words": [
+   "h741",
+   "h825",
+   "h871",
+   "h792",
+   "h796"
+  ],
+  "drill": "unit-H3-h741"
+ },
+ {
+  "id": "H3-h938",
+  "group": "H3",
+  "title": "At the table · B",
+  "words": [
+   "h938",
+   "h742",
+   "h720",
+   "h794",
+   "h850"
+  ],
+  "drill": "unit-H3-h938"
+ },
+ {
+  "id": "H3-h580",
+  "group": "H3",
+  "title": "Something sweet · A",
+  "words": [
+   "h580",
+   "h535",
+   "h534",
+   "h892",
+   "h883"
+  ],
+  "drill": "unit-H3-h580"
+ },
+ {
+  "id": "H3-h689",
+  "group": "H3",
+  "title": "Something sweet · B",
+  "words": [
+   "h689",
+   "h716",
+   "h648",
+   "h768",
+   "h704"
+  ],
+  "drill": "unit-H3-h689"
+ },
+ {
+  "id": "H3-h558",
+  "group": "H3",
+  "title": "Try it on · A",
+  "words": [
+   "h558",
+   "h824",
+   "h577",
+   "h812",
+   "h606"
+  ],
+  "drill": "unit-H3-h558"
+ },
+ {
+  "id": "H3-h901",
+  "group": "H3",
+  "title": "Try it on · B",
+  "words": [
+   "h901",
+   "h845",
+   "h575",
+   "h667",
+   "h834"
+  ],
+  "drill": "unit-H3-h901"
+ },
+ {
+  "id": "H3-h681",
+  "group": "H3",
+  "title": "Compare styles · A",
+  "words": [
+   "h681",
+   "h744",
+   "h605",
+   "h721",
+   "h780"
+  ],
+  "drill": "unit-H3-h681"
+ },
+ {
+  "id": "H3-h745",
+  "group": "H3",
+  "title": "Compare styles · B",
+  "words": [
+   "h745",
+   "h732",
+   "h541",
+   "h552",
+   "h520"
+  ],
+  "drill": "unit-H3-h745"
+ },
+ {
+  "id": "H3-h806",
+  "group": "H3",
+  "title": "Time on a calendar · A",
+  "words": [
+   "h806",
+   "h673",
+   "h805",
+   "h672",
+   "h660"
+  ],
+  "drill": "unit-H3-h806"
+ },
+ {
+  "id": "H3-h998",
+  "group": "H3",
+  "title": "Time on a calendar · B",
+  "words": [
+   "h998",
+   "h930",
+   "h929",
+   "h671",
+   "h974"
+  ],
+  "drill": "unit-H3-h998"
+ },
+ {
+  "id": "H3-h641",
+  "group": "H3",
+  "title": "Just now · A",
+  "words": [
+   "h641",
+   "h643",
+   "h642",
+   "h862",
+   "h766"
+  ],
+  "drill": "unit-H3-h641"
+ },
+ {
+  "id": "H3-h540",
+  "group": "H3",
+  "title": "Just now · B",
+  "words": [
+   "h540",
+   "h983",
+   "h544",
+   "h735",
+   "h513"
+  ],
+  "drill": "unit-H3-h540"
+ },
+ {
+  "id": "H3-h674",
+  "group": "H3",
+  "title": "Make the flight · A",
+  "words": [
+   "h674",
+   "h909",
+   "h893",
+   "h802",
+   "h562"
+  ],
+  "drill": "unit-H3-h674"
+ },
+ {
+  "id": "H3-h699",
+  "group": "H3",
+  "title": "Make the flight · B",
+  "words": [
+   "h699",
+   "h869",
+   "h644",
+   "h567",
+   "h747"
+  ],
+  "drill": "unit-H3-h699"
+ },
+ {
+  "id": "H3-h533",
+  "group": "H3",
+  "title": "At a hotel · A",
+  "words": [
+   "h533",
+   "h619",
+   "h632",
+   "h590",
+   "h591"
+  ],
+  "drill": "unit-H3-h533"
+ },
+ {
+  "id": "H3-h666",
+  "group": "H3",
+  "title": "At a hotel · B",
+  "words": [
+   "h666",
+   "h680",
+   "h596",
+   "h539",
+   "h633"
+  ],
+  "drill": "unit-H3-h666"
+ },
+ {
+  "id": "H3-h847",
+  "group": "H3",
+  "title": "Travel safely · A",
+  "words": [
+   "h847",
+   "h803",
+   "h991",
+   "h800",
+   "h754"
+  ],
+  "drill": "unit-H3-h847"
+ },
+ {
+  "id": "H3-h717",
+  "group": "H3",
+  "title": "Travel safely · B",
+  "words": [
+   "h717",
+   "h765",
+   "h670",
+   "h989",
+   "h505"
+  ],
+  "drill": "unit-H3-h717"
+ },
+ {
+  "id": "H3-h592",
+  "group": "H3",
+  "title": "Give directions · A",
+  "words": [
+   "h592",
+   "h894",
+   "h622",
+   "h763",
+   "h762"
+  ],
+  "drill": "unit-H3-h592"
+ },
+ {
+  "id": "H3-h707",
+  "group": "H3",
+  "title": "Give directions · B",
+  "words": [
+   "h707",
+   "h966",
+   "h769",
+   "h770",
+   "h898"
+  ],
+  "drill": "unit-H3-h707"
+ },
+ {
+  "id": "H3-h597",
+  "group": "H3",
+  "title": "Compass points · A",
+  "words": [
+   "h597",
+   "h776",
+   "h880",
+   "h517",
+   "h599"
+  ],
+  "drill": "unit-H3-h597"
+ },
+ {
+  "id": "H3-h518",
+  "group": "H3",
+  "title": "Compass points · B",
+  "words": [
+   "h518",
+   "h777",
+   "h882",
+   "h598",
+   "h881"
+  ],
+  "drill": "unit-H3-h518"
+ },
+ {
+  "id": "H3-h600",
+  "group": "H3",
+  "title": "A place to visit · A",
+  "words": [
+   "h600",
+   "h884",
+   "h658",
+   "h560",
+   "h833"
+  ],
+  "drill": "unit-H3-h600"
+ },
+ {
+  "id": "H3-h865",
+  "group": "H3",
+  "title": "A place to visit · B",
+  "words": [
+   "h865",
+   "h944",
+   "h947",
+   "h832",
+   "h749"
+  ],
+  "drill": "unit-H3-h865"
+ },
+ {
+  "id": "H3-h649",
+  "group": "H3",
+  "title": "A day outdoors · A",
+  "words": [
+   "h649",
+   "h675",
+   "h955",
+   "h547",
+   "h548"
+  ],
+  "drill": "unit-H3-h649"
+ },
+ {
+  "id": "H3-h842",
+  "group": "H3",
+  "title": "A day outdoors · B",
+  "words": [
+   "h842",
+   "h726",
+   "h668",
+   "h823",
+   "h661"
+  ],
+  "drill": "unit-H3-h842"
+ },
+ {
+  "id": "H3-h603",
+  "group": "H3",
+  "title": "Talk about pets · A",
+  "words": [
+   "h603",
+   "h604",
+   "h576",
+   "h785",
+   "h918"
+  ],
+  "drill": "unit-H3-h603"
+ },
+ {
+  "id": "H3-h764",
+  "group": "H3",
+  "title": "Talk about pets · B",
+  "words": [
+   "h764",
+   "h919",
+   "h984",
+   "h617",
+   "h799"
+  ],
+  "drill": "unit-H3-h764"
+ },
+ {
+  "id": "H3-h694",
+  "group": "H3",
+  "title": "Across the seasons · A",
+  "words": [
+   "h694",
+   "h848",
+   "h693",
+   "h568",
+   "h889"
+  ],
+  "drill": "unit-H3-h694"
+ },
+ {
+  "id": "H3-h810",
+  "group": "H3",
+  "title": "Across the seasons · B",
+  "words": [
+   "h810",
+   "h601",
+   "h753",
+   "h849",
+   "h958"
+  ],
+  "drill": "unit-H3-h810"
+ },
+ {
+  "id": "H3-h629",
+  "group": "H3",
+  "title": "A weather forecast · A",
+  "words": [
+   "h629",
+   "h651",
+   "h951",
+   "h820",
+   "h526"
+  ],
+  "drill": "unit-H3-h629"
+ },
+ {
+  "id": "H3-h527",
+  "group": "H3",
+  "title": "A weather forecast · B",
+  "words": [
+   "h527",
+   "h528",
+   "h959",
+   "h646",
+   "h851"
+  ],
+  "drill": "unit-H3-h527"
+ },
+ {
+  "id": "H3-h899",
+  "group": "H3",
+  "title": "School life · A",
+  "words": [
+   "h899",
+   "h900",
+   "h507",
+   "h783",
+   "h915"
+  ],
+  "drill": "unit-H3-h899"
+ },
+ {
+  "id": "H3-h565",
+  "group": "H3",
+  "title": "School life · B",
+  "words": [
+   "h565",
+   "h627",
+   "h835",
+   "h669",
+   "h708"
+  ],
+  "drill": "unit-H3-h565"
+ },
+ {
+  "id": "H3-h737",
+  "group": "H3",
+  "title": "Study tools · A",
+  "words": [
+   "h737",
+   "h738",
+   "h523",
+   "h524",
+   "h804"
+  ],
+  "drill": "unit-H3-h737"
+ },
+ {
+  "id": "H3-h980",
+  "group": "H3",
+  "title": "Study tools · B",
+  "words": [
+   "h980",
+   "h967",
+   "h921",
+   "h595",
+   "h863"
+  ],
+  "drill": "unit-H3-h980"
+ },
+ {
+  "id": "H3-h992",
+  "group": "H3",
+  "title": "Understand a text · A",
+  "words": [
+   "h992",
+   "h569",
+   "h550",
+   "h952",
+   "h867"
+  ],
+  "drill": "unit-H3-h992"
+ },
+ {
+  "id": "H3-h722",
+  "group": "H3",
+  "title": "Understand a text · B",
+  "words": [
+   "h722",
+   "h723",
+   "h607",
+   "h609",
+   "h650"
+  ],
+  "drill": "unit-H3-h722"
+ },
+ {
+  "id": "H3-h759",
+  "group": "H3",
+  "title": "Talk about learning · A",
+  "words": [
+   "h759",
+   "h760",
+   "h751",
+   "h752",
+   "h634"
+  ],
+  "drill": "unit-H3-h759"
+ },
+ {
+  "id": "H3-h852",
+  "group": "H3",
+  "title": "Talk about learning · B",
+  "words": [
+   "h852",
+   "h846",
+   "h999",
+   "h559",
+   "h786"
+  ],
+  "drill": "unit-H3-h852"
+ },
+ {
+  "id": "H3-h781",
+  "group": "H3",
+  "title": "Solve a problem · A",
+  "words": [
+   "h781",
+   "h843",
+   "h700",
+   "h818",
+   "h778"
+  ],
+  "drill": "unit-H3-h781"
+ },
+ {
+  "id": "H3-h570",
+  "group": "H3",
+  "title": "Solve a problem · B",
+  "words": [
+   "h570",
+   "h817",
+   "h621",
+   "h714",
+   "h807"
+  ],
+  "drill": "unit-H3-h570"
+ },
+ {
+  "id": "H3-h868",
+  "group": "H3",
+  "title": "Meet a deadline · A",
+  "words": [
+   "h868",
+   "h920",
+   "h561",
+   "h808",
+   "h510"
+  ],
+  "drill": "unit-H3-h868"
+ },
+ {
+  "id": "H3-h511",
+  "group": "H3",
+  "title": "Meet a deadline · B",
+  "words": [
+   "h511",
+   "h525",
+   "h912",
+   "h939",
+   "h635"
+  ],
+  "drill": "unit-H3-h511"
+ },
+ {
+  "id": "H3-h512",
+  "group": "H3",
+  "title": "Work with others · A",
+  "words": [
+   "h512",
+   "h859",
+   "h718",
+   "h684",
+   "h727"
+  ],
+  "drill": "unit-H3-h512"
+ },
+ {
+  "id": "H3-h683",
+  "group": "H3",
+  "title": "Work with others · B",
+  "words": [
+   "h683",
+   "h987",
+   "h985",
+   "h546",
+   "h688"
+  ],
+  "drill": "unit-H3-h683"
+ },
+ {
+  "id": "H3-h614",
+  "group": "H3",
+  "title": "Write a letter · A",
+  "words": [
+   "h614",
+   "h942",
+   "h943",
+   "h906",
+   "h836"
+  ],
+  "drill": "unit-H3-h614"
+ },
+ {
+  "id": "H3-h837",
+  "group": "H3",
+  "title": "Write a letter · B",
+  "words": [
+   "h837",
+   "h630",
+   "h873",
+   "h653",
+   "h728"
+  ],
+  "drill": "unit-H3-h837"
+ },
+ {
+  "id": "H3-h936",
+  "group": "H3",
+  "title": "Ask for a loan · A",
+  "words": [
+   "h936",
+   "h937",
+   "h907",
+   "h725",
+   "h715"
+  ],
+  "drill": "unit-H3-h936"
+ },
+ {
+  "id": "H3-h678",
+  "group": "H3",
+  "title": "Ask for a loan · B",
+  "words": [
+   "h678",
+   "h941",
+   "h948",
+   "h914",
+   "h913"
+  ],
+  "drill": "unit-H3-h678"
+ },
+ {
+  "id": "H3-h816",
+  "group": "H3",
+  "title": "Say what you think · A",
+  "words": [
+   "h816",
+   "h797",
+   "h933",
+   "h730",
+   "h891"
+  ],
+  "drill": "unit-H3-h816"
+ },
+ {
+  "id": "H3-h860",
+  "group": "H3",
+  "title": "Say what you think · B",
+  "words": [
+   "h860",
+   "h773",
+   "h757",
+   "h602",
+   "h924"
+  ],
+  "drill": "unit-H3-h860"
+ },
+ {
+  "id": "H3-h819",
+  "group": "H3",
+  "title": "Conditional plans · A",
+  "words": [
+   "h819",
+   "h586",
+   "h978",
+   "h979",
+   "h538"
+  ],
+  "drill": "unit-H3-h819"
+ },
+ {
+  "id": "H3-h611",
+  "group": "H3",
+  "title": "Conditional plans · B",
+  "words": [
+   "h611",
+   "h731",
+   "h733",
+   "h685",
+   "h686"
+  ],
+  "drill": "unit-H3-h611"
+ },
+ {
+  "id": "H3-h566",
+  "group": "H3",
+  "title": "Boundaries · A",
+  "words": [
+   "h566",
+   "h932",
+   "h931",
+   "h934",
+   "h977"
+  ],
+  "drill": "unit-H3-h566"
+ },
+ {
+  "id": "H3-h976",
+  "group": "H3",
+  "title": "Boundaries · B",
+  "words": [
+   "h976",
+   "h975",
+   "h531",
+   "h798",
+   "h981"
+  ],
+  "drill": "unit-H3-h976"
+ },
+ {
+  "id": "H3-h876",
+  "group": "H3",
+  "title": "Who and why · A",
+  "words": [
+   "h876",
+   "h877",
+   "h645",
+   "h656",
+   "h946"
+  ],
+  "drill": "unit-H3-h876"
+ },
+ {
+  "id": "H3-h940",
+  "group": "H3",
+  "title": "Who and why · B",
+  "words": [
+   "h940",
+   "h657",
+   "h521",
+   "h581",
+   "h908"
+  ],
+  "drill": "unit-H3-h940"
+ },
+ {
+  "id": "H3-h616",
+  "group": "H3",
+  "title": "What happened? · A",
+  "words": [
+   "h616",
+   "h839",
+   "h838",
+   "h519",
+   "h628"
+  ],
+  "drill": "unit-H3-h616"
+ },
+ {
+  "id": "H3-h583",
+  "group": "H3",
+  "title": "What happened? · B",
+  "words": [
+   "h583",
+   "h584",
+   "h587",
+   "h585",
+   "h542"
+  ],
+  "drill": "unit-H3-h583"
+ },
+ {
+  "id": "H3-h638",
+  "group": "H3",
+  "title": "Get well · A",
+  "words": [
+   "h638",
+   "h615",
+   "h537",
+   "h988",
+   "h564"
+  ],
+  "drill": "unit-H3-h638"
+ },
+ {
+  "id": "H3-h702",
+  "group": "H3",
+  "title": "Get well · B",
+  "words": [
+   "h702",
+   "h698",
+   "h608",
+   "h705",
+   "h864"
+  ],
+  "drill": "unit-H3-h702"
+ },
+ {
+  "id": "H3-h995",
+  "group": "H3",
+  "title": "Hearing and speaking · A",
+  "words": [
+   "h995",
+   "h612",
+   "h613",
+   "h830",
+   "h831"
+  ],
+  "drill": "unit-H3-h995"
+ },
+ {
+  "id": "H3-h782",
+  "group": "H3",
+  "title": "Hearing and speaking · B",
+  "words": [
+   "h782",
+   "h935",
+   "h703",
+   "h682",
+   "h529"
+  ],
+  "drill": "unit-H3-h782"
+ },
+ {
+  "id": "H3-h853",
+  "group": "H3",
+  "title": "Sports day · A",
+  "words": [
+   "h853",
+   "h854",
+   "h811",
+   "h960",
+   "h961"
+  ],
+  "drill": "unit-H3-h853"
+ },
+ {
+  "id": "H3-h522",
+  "group": "H3",
+  "title": "Sports day · B",
+  "words": [
+   "h522",
+   "h872",
+   "h950",
+   "h856",
+   "h789"
+  ],
+  "drill": "unit-H3-h522"
+ },
+ {
+  "id": "H3-h530",
+  "group": "H3",
+  "title": "At the show · A",
+  "words": [
+   "h530",
+   "h709",
+   "h870",
+   "h676",
+   "h772"
+  ],
+  "drill": "unit-H3-h530"
+ },
+ {
+  "id": "H3-h878",
+  "group": "H3",
+  "title": "At the show · B",
+  "words": [
+   "h878",
+   "h945",
+   "h710",
+   "h659",
+   "h903"
+  ],
+  "drill": "unit-H3-h878"
+ },
+ {
+  "id": "H3-h972",
+  "group": "H3",
+  "title": "A photo album · A",
+  "words": [
+   "h972",
+   "h791",
+   "h973",
+   "h895",
+   "h815"
+  ],
+  "drill": "unit-H3-h972"
+ },
+ {
+  "id": "H3-h771",
+  "group": "H3",
+  "title": "A photo album · B",
+  "words": [
+   "h771",
+   "h563",
+   "h692",
+   "h874",
+   "h712"
+  ],
+  "drill": "unit-H3-h771"
+ },
+ {
+  "id": "H3-h573",
+  "group": "H3",
+  "title": "How much? · A",
+  "words": [
+   "h573",
+   "h687",
+   "h925",
+   "h663",
+   "h551"
+  ],
+  "drill": "unit-H3-h573"
+ },
+ {
+  "id": "H3-h719",
+  "group": "H3",
+  "title": "How much? · B",
+  "words": [
+   "h719",
+   "h664",
+   "h927",
+   "h582",
+   "h858"
+  ],
+  "drill": "unit-H3-h719"
+ },
+ {
+  "id": "H3-h640",
+  "group": "H3",
+  "title": "Actions and advice · A",
+  "words": [
+   "h640",
+   "h706",
+   "h965",
+   "h964",
+   "h801"
+  ],
+  "drill": "unit-H3-h640"
+ },
+ {
+  "id": "H3-h543",
+  "group": "H3",
+  "title": "Actions and advice · B",
+  "words": [
+   "h543",
+   "h996",
+   "h697",
+   "h923",
+   "h593"
+  ],
+  "drill": "unit-H3-h543"
+ },
+ {
+  "id": "H3-h904",
+  "group": "H3",
+  "title": "The latest news · A",
+  "words": [
+   "h904",
+   "h618",
+   "h556",
+   "h557",
+   "h690"
+  ],
+  "drill": "unit-H3-h904"
+ },
+ {
+  "id": "H3-h665",
+  "group": "H3",
+  "title": "The latest news · B",
+  "words": [
+   "h665",
+   "h516",
+   "h997",
+   "h956",
+   "h990"
+  ],
+  "drill": "unit-H3-h665"
+ },
+ {
+  "id": "F-x没",
+  "group": "F",
+  "title": "Screen dialogue · not (event)",
+  "words": [
+   "x没",
+   "x是的",
+   "x话",
+   "x就是",
+   "x一点"
+  ],
+  "drill": "unit-F-x没"
+ },
+ {
+  "id": "F-x还有",
+  "group": "F",
+  "title": "Screen dialogue · also · in addition",
+  "words": [
+   "x还有",
+   "x看到",
+   "x回家",
+   "x今晚",
+   "x计划"
+  ],
+  "drill": "unit-F-x还有"
+ },
+ {
+  "id": "F-x北京",
+  "group": "F",
+  "title": "Screen dialogue · Beijing",
+  "words": [
+   "x北京",
+   "x火车站",
+   "x死",
+   "x一切",
+   "x么"
+  ],
+  "drill": "unit-F-x北京"
+ },
+ {
+  "id": "F-x也许",
+  "group": "F",
+  "title": "Screen dialogue · perhaps",
+  "words": [
+   "x也许",
+   "x嗯",
+   "x嘿",
+   "x噢",
+   "x当"
+  ],
+  "drill": "unit-F-x也许"
+ },
+ {
+  "id": "F-x杀",
+  "group": "F",
+  "title": "Screen dialogue · kill",
+  "words": [
+   "x杀",
+   "x看看",
+   "x呃",
+   "x哦",
+   "x嗨"
+  ],
+  "drill": "unit-F-x杀"
+ },
+ {
+  "id": "F-x感觉",
+  "group": "F",
+  "title": "Screen dialogue · feeling",
+  "words": [
+   "x感觉",
+   "x所有",
+   "x找到",
+   "x将",
+   "x抱歉"
+  ],
+  "drill": "unit-F-x感觉"
+ },
+ {
+  "id": "F-x而",
+  "group": "F",
+  "title": "Screen dialogue · whereas",
+  "words": [
+   "x而",
+   "x不过",
+   "x呀",
+   "x啦",
+   "x成"
+  ],
+  "drill": "unit-F-x而"
+ },
+ {
+  "id": "F-x棒",
+  "group": "F",
+  "title": "Screen dialogue · great",
+  "words": [
+   "x棒",
+   "x等等",
+   "x继续",
+   "x停",
+   "x够"
+  ],
+  "drill": "unit-F-x棒"
+ },
+ {
+  "id": "F-x如何",
+  "group": "F",
+  "title": "Screen dialogue · how",
+  "words": [
+   "x如何",
+   "x并",
+   "x感谢",
+   "x掉",
+   "x敢"
+  ],
+  "drill": "unit-F-x如何"
+ },
+ {
+  "id": "F-x有人",
+  "group": "F",
+  "title": "Screen dialogue · someone",
+  "words": [
+   "x有人",
+   "x求",
+   "x活",
+   "x爸",
+   "x确定"
+  ],
+  "drill": "unit-F-x有人"
+ },
+ {
+  "id": "F-x管",
+  "group": "F",
+  "title": "Screen dialogue · manage",
+  "words": [
+   "x管",
+   "x者",
+   "x警察",
+   "x上帝",
+   "x之后"
+  ],
+  "drill": "unit-F-x管"
+ },
+ {
+  "id": "F-x伙计",
+  "group": "F",
+  "title": "Screen dialogue · buddy",
+  "words": [
+   "x伙计",
+   "x俩",
+   "x兄弟",
+   "x哇",
+   "x嘛"
+  ],
+  "drill": "unit-F-x伙计"
+ },
+ {
+  "id": "F-x女孩",
+  "group": "F",
+  "title": "Screen dialogue · girl",
+  "words": [
+   "x女孩",
+   "x完全",
+   "x定",
+   "x宝贝",
+   "x家伙"
+  ],
+  "drill": "unit-F-x女孩"
+ },
+ {
+  "id": "F-x弄",
+  "group": "F",
+  "title": "Screen dialogue · get or make",
+  "words": [
+   "x弄",
+   "x情况",
+   "x搞",
+   "x枪",
+   "x第一"
+  ],
+  "drill": "unit-F-x弄"
+ },
+ {
+  "id": "F-x美国",
+  "group": "F",
+  "title": "Screen dialogue · United States",
+  "words": [
+   "x美国",
+   "x肯定",
+   "x谈谈",
+   "x不能",
+   "x从来"
+  ],
+  "drill": "unit-F-x美国"
+ },
+ {
+  "id": "F-x份",
+  "group": "F",
+  "title": "Screen dialogue · copy or portion counter",
+  "words": [
+   "x份",
+   "x妈",
+   "x成为",
+   "x永远",
+   "x父亲"
+  ],
+  "drill": "unit-F-x份"
+ },
+ {
+  "id": "F-x留",
+  "group": "F",
+  "title": "Screen dialogue · stay",
+  "words": [
+   "x留",
+   "x真是",
+   "x算",
+   "x见到",
+   "x之"
+  ],
+  "drill": "unit-F-x留"
+ },
+ {
+  "id": "F-x之前",
+  "group": "F",
+  "title": "Screen dialogue · before",
+  "words": [
+   "x之前",
+   "x于",
+   "x以",
+   "x任何",
+   "x到底"
+  ],
+  "drill": "unit-F-x之前"
+ },
+ {
+  "id": "F-x另",
+  "group": "F",
+  "title": "Screen dialogue · separately",
+  "words": [
+   "x另",
+   "x场",
+   "x心",
+   "x所",
+   "x根本"
+  ],
+  "drill": "unit-F-x另"
+ },
+ {
+  "id": "F-x没什么",
+  "group": "F",
+  "title": "Screen dialogue · nothing",
+  "words": [
+   "x没什么",
+   "x谈",
+   "x这种",
+   "x与",
+   "x他妈的"
+  ],
+  "drill": "unit-F-x没什么"
+ },
+ {
+  "id": "F-x却",
+  "group": "F",
+  "title": "Screen dialogue · yet",
+  "words": [
+   "x却",
+   "x亲爱",
+   "x赢",
+   "x闭",
+   "x处理"
+  ],
+  "drill": "unit-F-x却"
+ },
+ {
+  "id": "F-x好好",
+  "group": "F",
+  "title": "Screen dialogue · properly",
+  "words": [
+   "x好好",
+   "x已",
+   "x拉",
+   "x有点",
+   "x极了"
+  ],
+  "drill": "unit-F-x好好"
+ },
+ {
+  "id": "F-x此",
+  "group": "F",
+  "title": "Screen dialogue · this",
+  "words": [
+   "x此",
+   "x疯",
+   "x糟",
+   "x美",
+   "x行动"
+  ],
+  "drill": "unit-F-x此"
+ },
+ {
+  "id": "F-x醒",
+  "group": "F",
+  "title": "Screen dialogue · wake up",
+  "words": [
+   "x醒",
+   "x麻烦",
+   "x儿",
+   "x全",
+   "x内"
+  ],
+  "drill": "unit-F-x醒"
+ },
+ {
+  "id": "F-x危险",
+  "group": "F",
+  "title": "Screen dialogue · dangerous",
+  "words": [
+   "x危险",
+   "x原因",
+   "x处",
+   "x当时",
+   "x待"
+  ],
+  "drill": "unit-F-x危险"
+ },
+ {
+  "id": "F-x律师",
+  "group": "F",
+  "title": "Screen dialogue · lawyer",
+  "words": [
+   "x律师",
+   "x成功",
+   "x抓",
+   "x拍",
+   "x控制"
+  ],
+  "drill": "unit-F-x律师"
+ },
+ {
+  "id": "F-x救",
+  "group": "F",
+  "title": "Screen dialogue · save",
+  "words": [
+   "x救",
+   "x无",
+   "x无法",
+   "x案子",
+   "x派"
+  ],
+  "drill": "unit-F-x救"
+ },
+ {
+  "id": "F-x消息",
+  "group": "F",
+  "title": "Screen dialogue · news",
+  "words": [
+   "x消息",
+   "x混蛋",
+   "x猜",
+   "x甚至",
+   "x由"
+  ],
+  "drill": "unit-F-x消息"
+ },
+ {
+  "id": "F-x确实",
+  "group": "F",
+  "title": "Screen dialogue · indeed",
+  "words": [
+   "x确实",
+   "x第二",
+   "x绝对",
+   "x联系",
+   "x至少"
+  ],
+  "drill": "unit-F-x确实"
+ },
+ {
+  "id": "F-x解释",
+  "group": "F",
+  "title": "Screen dialogue · explain",
+  "words": [
+   "x解释",
+   "x讨厌",
+   "x证明",
+   "x身上",
+   "x连"
+  ],
+  "drill": "unit-F-x解释"
+ },
+ {
+  "id": "F-x长官",
+  "group": "F",
+  "title": "Screen dialogue · superior officer",
+  "words": [
+   "x长官",
+   "x队",
+   "x主意",
+   "x人们",
+   "x令"
+  ],
+  "drill": "unit-F-x长官"
+ },
+ {
+  "id": "F-x伤害",
+  "group": "F",
+  "title": "Screen dialogue · hurt",
+  "words": [
+   "x伤害",
+   "x保证",
+   "x倒",
+   "x偷",
+   "x出现"
+  ],
+  "drill": "unit-F-x伤害"
+ },
+ {
+  "id": "F-x听到",
+  "group": "F",
+  "title": "Screen dialogue · hear",
+  "words": [
+   "x听到",
+   "x哈",
+   "x喔",
+   "x失去",
+   "x如此"
+  ],
+  "drill": "unit-F-x听到"
+ },
+ {
+  "id": "F-x小姐",
+  "group": "F",
+  "title": "Screen dialogue · Miss (after surname)",
+  "words": [
+   "x小姐",
+   "x或许",
+   "x指",
+   "x探",
+   "x改变"
+  ],
+  "drill": "unit-F-x小姐"
+ },
+ {
+  "id": "F-x杯",
+  "group": "F",
+  "title": "Screen dialogue · cupful",
+  "words": [
+   "x杯",
+   "x母亲",
+   "x生",
+   "x生命",
+   "x看上去"
+  ],
+  "drill": "unit-F-x杯"
+ },
+ {
+  "id": "F-x约会",
+  "group": "F",
+  "title": "Screen dialogue · go on a date",
+  "words": [
+   "x约会",
+   "x结果",
+   "x考虑",
+   "x舞",
+   "x表现"
+  ],
+  "drill": "unit-F-x约会"
+ },
+ {
+  "id": "F-x该死",
+  "group": "F",
+  "title": "Screen dialogue · damn (rude)",
+  "words": [
+   "x该死",
+   "x调查",
+   "x进入",
+   "x进行",
+   "x通过"
+  ],
+  "drill": "unit-F-x该死"
+ },
+ {
+  "id": "F-x首",
+  "group": "F",
+  "title": "Screen dialogue · song counter",
+  "words": [
+   "x首",
+   "x保护",
+   "x唯一",
+   "x总统",
+   "x拜托"
+  ],
+  "drill": "unit-F-x首"
+ },
+ {
+  "id": "F-x接受",
+  "group": "F",
+  "title": "Screen dialogue · accept",
+  "words": [
+   "x接受",
+   "x整个",
+   "x是否",
+   "x曾经",
+   "x真正"
+  ],
+  "drill": "unit-F-x接受"
+ },
+ {
+  "id": "F-x能够",
+  "group": "F",
+  "title": "Screen dialogue · be able to",
+  "words": [
+   "x能够",
+   "x难道",
+   "x不管",
+   "x之间",
+   "x呆"
+  ],
+  "drill": "unit-F-x能够"
+ },
+ {
+  "id": "F-x靠",
+  "group": "F",
+  "title": "Screen dialogue · be near",
+  "words": [
+   "x靠",
+   "x事实上",
+   "x作为",
+   "x如",
+   "x酷"
+  ],
+  "drill": "unit-F-x靠"
+ },
+ {
+  "id": "F-x付",
+  "group": "F",
+  "title": "Screen dialogue · pay",
+  "words": [
+   "x付",
+   "x傻",
+   "x啥",
+   "x强",
+   "x怪"
+  ],
+  "drill": "unit-F-x付"
+ },
+ {
+  "id": "F-x抓住",
+  "group": "F",
+  "title": "Screen dialogue · catch",
+  "words": [
+   "x抓住",
+   "x放弃",
+   "x真的",
+   "x紧张",
+   "x随便"
+  ],
+  "drill": "unit-F-x抓住"
+ },
+ {
+  "id": "F-x黑",
+  "group": "F",
+  "title": "Screen dialogue · black",
+  "words": [
+   "x黑",
+   "x事实",
+   "x保持",
+   "x凶手",
+   "x同"
+  ],
+  "drill": "unit-F-x黑"
+ },
+ {
+  "id": "F-x多久",
+  "group": "F",
+  "title": "Screen dialogue · how long",
+  "words": [
+   "x多久",
+   "x家里",
+   "x干吗",
+   "x开枪",
+   "x放松"
+  ],
+  "drill": "unit-F-x多久"
+ },
+ {
+  "id": "F-x斯",
+  "group": "F",
+  "title": "Screen dialogue · this (literary)",
+  "words": [
+   "x斯",
+   "x杰克",
+   "x正常",
+   "x点儿",
+   "x特"
+  ],
+  "drill": "unit-F-x斯"
+ },
+ {
+  "id": "F-x祝",
+  "group": "F",
+  "title": "Screen dialogue · wish",
+  "words": [
+   "x祝",
+   "x血",
+   "x警",
+   "x证据",
+   "x转"
+  ],
+  "drill": "unit-F-x祝"
+ },
+ {
+  "id": "F-x那天",
+  "group": "F",
+  "title": "Screen dialogue · that day",
+  "words": [
+   "x那天",
+   "x冷静",
+   "x博士",
+   "x各位",
+   "x夫人"
+  ],
+  "drill": "unit-F-x那天"
+ },
+ {
+  "id": "F-x底",
+  "group": "F",
+  "title": "Screen dialogue · end",
+  "words": [
+   "x底",
+   "x想象",
+   "x戴",
+   "x扔",
+   "x替"
+  ],
+  "drill": "unit-F-x底"
+ },
+ {
+  "id": "F-x本来",
+  "group": "F",
+  "title": "Screen dialogue · originally",
+  "words": [
+   "x本来",
+   "x梦",
+   "x步",
+   "x气",
+   "x玩笑"
+  ],
+  "drill": "unit-F-x本来"
+ },
+ {
+  "id": "F-x男孩",
+  "group": "F",
+  "title": "Screen dialogue · boy",
+  "words": [
+   "x男孩",
+   "x留下",
+   "x的确",
+   "x直接",
+   "x瞧"
+  ],
+  "drill": "unit-F-x男孩"
+ },
+ {
+  "id": "F-x秘密",
+  "group": "F",
+  "title": "Screen dialogue · secret",
+  "words": [
+   "x秘密",
+   "x精神",
+   "x糟糕",
+   "x系统",
+   "x纽约"
+  ],
+  "drill": "unit-F-x秘密"
+ },
+ {
+  "id": "F-x藏",
+  "group": "F",
+  "title": "Screen dialogue · hide",
+  "words": [
+   "x藏",
+   "x装",
+   "x记录",
+   "x身",
+   "x部分"
+  ],
+  "drill": "unit-F-x藏"
+ },
+ {
+  "id": "F-x重",
+  "group": "F",
+  "title": "Screen dialogue · heavy",
+  "words": [
+   "x重",
+   "x重新",
+   "x阻止",
+   "x集",
+   "x不再"
+  ],
+  "drill": "unit-F-x重"
+ },
+ {
+  "id": "F-x从没",
+  "group": "F",
+  "title": "Screen dialogue · never",
+  "words": [
+   "x从没",
+   "x伤",
+   "x使",
+   "x克",
+   "x加油"
+  ],
+  "drill": "unit-F-x从没"
+ },
+ {
+  "id": "F-x命",
+  "group": "F",
+  "title": "Screen dialogue · life",
+  "words": [
+   "x命",
+   "x回到",
+   "x太太",
+   "x实际上",
+   "x小子"
+  ],
+  "drill": "unit-F-x命"
+ },
+ {
+  "id": "F-x情",
+  "group": "F",
+  "title": "Screen dialogue · affection",
+  "words": [
+   "x情",
+   "x想法",
+   "x报告",
+   "x昨晚",
+   "x样子"
+  ],
+  "drill": "unit-F-x情"
+ },
+ {
+  "id": "F-x每天",
+  "group": "F",
+  "title": "Screen dialogue · every day",
+  "words": [
+   "x每天",
+   "x派对",
+   "x滚",
+   "x片",
+   "x犯"
+  ],
+  "drill": "unit-F-x每天"
+ },
+ {
+  "id": "F-x现场",
+  "group": "F",
+  "title": "Screen dialogue · scene",
+  "words": [
+   "x现场",
+   "x碰",
+   "x简直",
+   "x耶",
+   "x能力"
+  ],
+  "drill": "unit-F-x现场"
+ },
+ {
+  "id": "F-x鬼",
+  "group": "F",
+  "title": "Screen dialogue · ghost",
+  "words": [
+   "x鬼",
+   "x不好",
+   "x其中",
+   "x另外",
+   "x完美"
+  ],
+  "drill": "unit-F-x鬼"
+ },
+ {
+  "id": "F-x家庭",
+  "group": "F",
+  "title": "Screen dialogue · family",
+  "words": [
+   "x家庭",
+   "x带来",
+   "x性",
+   "x提",
+   "x方式"
+  ],
+  "drill": "unit-F-x家庭"
+ },
+ {
+  "id": "F-x曾",
+  "group": "F",
+  "title": "Screen dialogue · once",
+  "words": [
+   "x曾",
+   "x有趣",
+   "x父母",
+   "x理解",
+   "x监狱"
+  ],
+  "drill": "unit-F-x曾"
+ },
+ {
+  "id": "F-x目标",
+  "group": "F",
+  "title": "Screen dialogue · goal",
+  "words": [
+   "x目标",
+   "x经历",
+   "x老兄",
+   "x而已",
+   "x谋杀"
+  ],
+  "drill": "unit-F-x目标"
+ },
+ {
+  "id": "F-x象",
+  "group": "F",
+  "title": "Screen dialogue · elephant",
+  "words": [
+   "x象",
+   "x负责",
+   "x那种",
+   "x介意",
+   "x任务"
+  ],
+  "drill": "unit-F-x象"
+ },
+ {
+  "id": "F-x作",
+  "group": "F",
+  "title": "Screen dialogue · serve as",
+  "words": [
+   "x作",
+   "x并且",
+   "x想到",
+   "x拥有",
+   "x死亡"
+  ],
+  "drill": "unit-F-x作"
+ },
+ {
+  "id": "F-x法",
+  "group": "F",
+  "title": "Screen dialogue · law",
+  "words": [
+   "x法",
+   "x疯狂",
+   "x部",
+   "x错误",
+   "x尸体"
+  ],
+  "drill": "unit-F-x法"
+ },
+ {
+  "id": "F-x恩",
+  "group": "F",
+  "title": "Screen dialogue · kindness",
+  "words": [
+   "x恩",
+   "x除非",
+   "x对于",
+   "x恭喜",
+   "x撒谎"
+  ],
+  "drill": "unit-F-x恩"
+ },
+ {
+  "id": "F-x满",
+  "group": "F",
+  "title": "Screen dialogue · full",
+  "words": [
+   "x满",
+   "x火",
+   "x事儿",
+   "x做到",
+   "x原谅"
+  ],
+  "drill": "unit-F-x满"
+ },
+ {
+  "id": "F-x命令",
+  "group": "F",
+  "title": "Screen dialogue · order",
+  "words": [
+   "x命令",
+   "x威胁",
+   "x尔",
+   "x尽",
+   "x幸运"
+  ],
+  "drill": "unit-F-x命令"
+ },
+ {
+  "id": "F-x必要",
+  "group": "F",
+  "title": "Screen dialogue · necessity",
+  "words": [
+   "x必要",
+   "x打扰",
+   "x支持",
+   "x正确",
+   "x消失"
+  ],
+  "drill": "unit-F-x必要"
+ },
+ {
+  "id": "F-x秒",
+  "group": "F",
+  "title": "Screen dialogue · second",
+  "words": [
+   "x秒",
+   "x答应",
+   "x老板",
+   "x输",
+   "x陪"
+  ],
+  "drill": "unit-F-x秒"
+ },
+ {
+  "id": "F-x骗",
+  "group": "F",
+  "title": "Screen dialogue · deceive",
+  "words": [
+   "x骗",
+   "x严重",
+   "x交",
+   "x人类",
+   "x似乎"
+  ],
+  "drill": "unit-F-x骗"
+ },
+ {
+  "id": "F-x信息",
+  "group": "F",
+  "title": "Screen dialogue · information",
+  "words": [
+   "x信息",
+   "x假",
+   "x光",
+   "x冲",
+   "x剩下"
+  ],
+  "drill": "unit-F-x信息"
+ },
+ {
+  "id": "F-x区",
+  "group": "F",
+  "title": "Screen dialogue · district",
+  "words": [
+   "x区",
+   "x吓",
+   "x失踪",
+   "x存在",
+   "x局"
+  ],
+  "drill": "unit-F-x区"
+ },
+ {
+  "id": "F-x干什么",
+  "group": "F",
+  "title": "Screen dialogue · do what",
+  "words": [
+   "x干什么",
+   "x座",
+   "x恨",
+   "x意义",
+   "x战争"
+  ],
+  "drill": "unit-F-x干什么"
+ },
+ {
+  "id": "F-x手术",
+  "group": "F",
+  "title": "Screen dialogue · surgery",
+  "words": [
+   "x手术",
+   "x投票",
+   "x按",
+   "x支",
+   "x放下"
+  ],
+  "drill": "unit-F-x手术"
+ },
+ {
+  "id": "F-x明显",
+  "group": "F",
+  "title": "Screen dialogue · obvious",
+  "words": [
+   "x明显",
+   "x显然",
+   "x未来",
+   "x武器",
+   "x犯罪"
+  ],
+  "drill": "unit-F-x明显"
+ },
+ {
+  "id": "F-x眼",
+  "group": "F",
+  "title": "Screen dialogue · glance",
+  "words": [
+   "x眼",
+   "x研究",
+   "x砸",
+   "x线",
+   "x线索"
+  ],
+  "drill": "unit-F-x眼"
+ },
+ {
+  "id": "F-x组",
+  "group": "F",
+  "title": "Screen dialogue · group",
+  "words": [
+   "x组",
+   "x脱",
+   "x自由",
+   "x超",
+   "x道"
+  ],
+  "drill": "unit-F-x组"
+ },
+ {
+  "id": "F-x那时",
+  "group": "F",
+  "title": "Screen dialogue · then",
+  "words": [
+   "x那时",
+   "x个人",
+   "x中心",
+   "x乱",
+   "x信任"
+  ],
+  "drill": "unit-F-x那时"
+ },
+ {
+  "id": "F-x值得",
+  "group": "F",
+  "title": "Screen dialogue · be worthwhile",
+  "words": [
+   "x值得",
+   "x全部",
+   "x其",
+   "x利用",
+   "x力量"
+  ],
+  "drill": "unit-F-x值得"
+ },
+ {
+  "id": "F-x加入",
+  "group": "F",
+  "title": "Screen dialogue · join",
+  "words": [
+   "x加入",
+   "x原来",
+   "x发誓",
+   "x同时",
+   "x套"
+  ],
+  "drill": "unit-F-x加入"
+ },
+ {
+  "id": "F-x实在",
+  "group": "F",
+  "title": "Screen dialogue · really",
+  "words": [
+   "x实在",
+   "x屁股",
+   "x建议",
+   "x恐怖",
+   "x感"
+  ],
+  "drill": "unit-F-x实在"
+ },
+ {
+  "id": "F-x承认",
+  "group": "F",
+  "title": "Screen dialogue · admit",
+  "words": [
+   "x承认",
+   "x挂",
+   "x提供",
+   "x操",
+   "x方面"
+  ],
+  "drill": "unit-F-x承认"
+ },
+ {
+  "id": "F-x日子",
+  "group": "F",
+  "title": "Screen dialogue · days",
+  "words": [
+   "x日子",
+   "x晚安",
+   "x来到",
+   "x根",
+   "x毁"
+  ],
+  "drill": "unit-F-x日子"
+ },
+ {
+  "id": "F-x治疗",
+  "group": "F",
+  "title": "Screen dialogue · treatment",
+  "words": [
+   "x治疗",
+   "x法官",
+   "x理由",
+   "x白痴",
+   "x真相"
+  ],
+  "drill": "unit-F-x治疗"
+ },
+ {
+  "id": "F-x知",
+  "group": "F",
+  "title": "Screen dialogue · know",
+  "words": [
+   "x知",
+   "x自",
+   "x训练",
+   "x记住",
+   "x选手"
+  ],
+  "drill": "unit-F-x知"
+ },
+ {
+  "id": "F-x钥匙",
+  "group": "F",
+  "title": "Screen dialogue · key",
+  "words": [
+   "x钥匙",
+   "x主",
+   "x享受",
+   "x代表",
+   "x位置"
+  ],
+  "drill": "unit-F-x钥匙"
+ },
+ {
+  "id": "F-x可怕",
+  "group": "F",
+  "title": "Screen dialogue · scary",
+  "words": [
+   "x可怕",
+   "x可怜",
+   "x台",
+   "x合作",
+   "x婚礼"
+  ],
+  "drill": "unit-F-x可怕"
+ },
+ {
+  "id": "F-x小孩",
+  "group": "F",
+  "title": "Screen dialogue · child",
+  "words": [
+   "x小孩",
+   "x撞",
+   "x政府",
+   "x整",
+   "x杀人"
+  ],
+  "drill": "unit-F-x小孩"
+ },
+ {
+  "id": "F-x杀死",
+  "group": "F",
+  "title": "Screen dialogue · kill",
+  "words": [
+   "x杀死",
+   "x案",
+   "x生意",
+   "x痛苦",
+   "x神"
+  ],
+  "drill": "unit-F-x杀死"
+ },
+ {
+  "id": "F-x组织",
+  "group": "F",
+  "title": "Screen dialogue · organize",
+  "words": [
+   "x组织",
+   "x老婆",
+   "x行为",
+   "x警官",
+   "x道歉"
+  ],
+  "drill": "unit-F-x组织"
+ },
+ {
+  "id": "F-x酒吧",
+  "group": "F",
+  "title": "Screen dialogue · bar",
+  "words": [
+   "x酒吧",
+   "x阿",
+   "x首先",
+   "x以及",
+   "x使用"
+  ],
+  "drill": "unit-F-x酒吧"
+ },
+ {
+  "id": "F-x即使",
+  "group": "F",
+  "title": "Screen dialogue · even if",
+  "words": [
+   "x即使",
+   "x同性恋",
+   "x否则",
+   "x好运",
+   "x姑娘"
+  ],
+  "drill": "unit-F-x即使"
+ },
+ {
+  "id": "F-x意识",
+  "group": "F",
+  "title": "Screen dialogue · realize",
+  "words": [
+   "x意识",
+   "x法律",
+   "x性感",
+   "x混",
+   "x自杀"
+  ],
+  "drill": "unit-F-x意识"
+ },
+ {
+  "id": "B-x金融",
+  "group": "B",
+  "title": "Clients at the bank",
+  "words": [
+   "x金融",
+   "x投资",
+   "x投资银行",
+   "x行业",
+   "x客户"
+  ],
+  "drill": "unit-B-x金融"
+ },
+ {
+  "id": "B-x业务",
+  "group": "B",
+  "title": "Who buys our software?",
+  "words": [
+   "x业务",
+   "x市场",
+   "x产品",
+   "x软件",
+   "x技术"
+  ],
+  "drill": "unit-B-x业务"
+ },
+ {
+  "id": "B-x制造业",
+  "group": "B",
+  "title": "The analyst team",
+  "words": [
+   "x制造业",
+   "x企业",
+   "x团队",
+   "x实习生",
+   "x分析师"
+  ],
+  "drill": "unit-B-x制造业"
+ },
+ {
+  "id": "B-x创始人",
+  "group": "B",
+  "title": "Signing the contract",
+  "words": [
+   "x创始人",
+   "x安排",
+   "x合同",
+   "x项目",
+   "x价格"
+  ],
+  "drill": "unit-B-x创始人"
+ },
+ {
+  "id": "B-x成本",
+  "group": "B",
+  "title": "Revenue versus profit",
+  "words": [
+   "x成本",
+   "x收入",
+   "x利润",
+   "x增长",
+   "x现金流"
+  ],
+  "drill": "unit-B-x成本"
+ },
+ {
+  "id": "B-x资产",
+  "group": "B",
+  "title": "The balance sheet",
+  "words": [
+   "x资产",
+   "x负债",
+   "x债务",
+   "x股东",
+   "x股权"
+  ],
+  "drill": "unit-B-x资产"
+ },
+ {
+  "id": "B-x估值",
+  "group": "B",
+  "title": "Funding an acquisition",
+  "words": [
+   "x估值",
+   "x交易",
+   "x收购",
+   "x并购",
+   "x融资"
+  ],
+  "drill": "unit-B-x估值"
+ },
+ {
+  "id": "B-x风险",
+  "group": "B",
+  "title": "Which currency?",
+  "words": [
+   "x风险",
+   "x人民币",
+   "x美元",
+   "x亿"
+  ],
+  "drill": "unit-B-x风险"
+ }
+]

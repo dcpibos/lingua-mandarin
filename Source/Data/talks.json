@@ -1,0 +1,2186 @@
+[
+ {
+  "id": "first-introductions",
+  "title": "First introductions",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-hello",
+    "q": [
+     "你好！",
+     "Nǐ hǎo!",
+     "Hello!"
+    ],
+    "cue": "Greet the speaker.",
+    "a": [
+     "你好！",
+     "Nǐ hǎo!",
+     "Hello!"
+    ]
+   },
+   {
+    "id": "line-i-m-xiao-an-and-you",
+    "q": [
+     "你叫什么名字？",
+     "Nǐ jiào shénme míngzi?",
+     "What’s your name?"
+    ],
+    "cue": "Say your name, then ask theirs.",
+    "a": [
+     "我叫小安。你呢？",
+     "Wǒ jiào Xiǎo’ān. Nǐ ne?",
+     "I’m Xiao’an. And you?"
+    ]
+   },
+   {
+    "id": "line-nice-to-meet-you-too",
+    "q": [
+     "我叫小林。很高兴认识你！",
+     "Wǒ jiào Xiǎolín. Hěn gāoxìng rènshi nǐ!",
+     "I’m Xiaolin. Nice to meet you!"
+    ],
+    "cue": "Say you’re pleased to meet them too.",
+    "a": [
+     "我也很高兴认识你！",
+     "Wǒ yě hěn gāoxìng rènshi nǐ!",
+     "Nice to meet you too!"
+    ]
+   }
+  ],
+  "choice": "Ask about tomorrow",
+  "branch": [
+   {
+    "id": "option-ask-about-tomorrow",
+    "q": [
+     "明天你来吗？",
+     "míng tiān nǐ lái ma?",
+     "Are you coming tomorrow?"
+    ],
+    "cue": "Say yes, then ask when.",
+    "a": [
+     "我来，几点见？",
+     "wǒ lái, jǐ diǎn jiàn?",
+     "Yes. What time shall we meet?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "at-university",
+  "title": "At university",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-yes-i-m-a-university-student",
+    "q": [
+     "你是学生吗？",
+     "Nǐ shì xuésheng ma?",
+     "Are you a student?"
+    ],
+    "cue": "Say you’re a university student.",
+    "a": [
+     "是，我是大学生。",
+     "Shì, wǒ shì dàxuéshēng.",
+     "Yes, I’m a university student."
+    ]
+   },
+   {
+    "id": "line-i-study-history-and-chinese",
+    "q": [
+     "你学什么？",
+     "Nǐ xué shénme?",
+     "What do you study?"
+    ],
+    "cue": "Say you study history and Chinese.",
+    "a": [
+     "我学历史和汉语。",
+     "Wǒ xué lìshǐ hé Hànyǔ.",
+     "I study history and Chinese."
+    ]
+   },
+   {
+    "id": "line-yes-i-just-started",
+    "q": [
+     "你刚开始学汉语吗？",
+     "Nǐ gāng kāishǐ xué Hànyǔ ma?",
+     "Have you just started learning Chinese?"
+    ],
+    "cue": "Say you’ve just started.",
+    "a": [
+     "对，我刚开始学。",
+     "Duì, wǒ gāng kāishǐ xué.",
+     "Yes, I just started."
+    ]
+   }
+  ],
+  "choice": "Find a study partner",
+  "branch": [
+   {
+    "id": "option-find-a-study-partner",
+    "q": [
+     "要一起练习吗？",
+     "yào yì qǐ liàn xí ma?",
+     "Shall we practice together?"
+    ],
+    "cue": "Suggest after class.",
+    "a": [
+     "好，下课以后吧。",
+     "hǎo, xià kè yǐ hòu ba.",
+     "Sure, after class."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "where-are-you-from",
+  "title": "Where are you from?",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-m-american",
+    "q": [
+     "你是哪国人？",
+     "Nǐ shì nǎ guó rén?",
+     "What country are you from?"
+    ],
+    "cue": "Say you’re American.",
+    "a": [
+     "我是美国人。",
+     "Wǒ shì Měiguó rén.",
+     "I’m American."
+    ]
+   },
+   {
+    "id": "line-i-live-in-london",
+    "q": [
+     "你现在住在哪儿？",
+     "Nǐ xiànzài zhù zài nǎr?",
+     "Where do you live now?"
+    ],
+    "cue": "Say you live in London.",
+    "a": [
+     "我住在伦敦。",
+     "Wǒ zhù zài Lúndūn.",
+     "I live in London."
+    ]
+   },
+   {
+    "id": "line-i-d-like-to-go-to-shanghai",
+    "q": [
+     "你想去中国吗？",
+     "Nǐ xiǎng qù Zhōngguó ma?",
+     "Do you want to go to China?"
+    ],
+    "cue": "Say you want to visit Shanghai.",
+    "a": [
+     "我想去上海。",
+     "Wǒ xiǎng qù Shànghǎi.",
+     "I’d like to go to Shanghai."
+    ]
+   }
+  ],
+  "choice": "Choose a route",
+  "branch": [
+   {
+    "id": "option-choose-a-route",
+    "q": [
+     "你怎么去上海？",
+     "nǐ zěn me qù shàng hǎi?",
+     "How will you get to Shanghai?"
+    ],
+    "cue": "Say you plan to fly.",
+    "a": [
+     "我打算坐飞机去。",
+     "wǒ dǎ suàn zuò fēi jī qù.",
+     "I plan to fly."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a-cup-of-tea",
+  "title": "A cup of tea",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-d-like-tea-thanks",
+    "q": [
+     "你想喝什么？",
+     "Nǐ xiǎng hē shénme?",
+     "What would you like to drink?"
+    ],
+    "cue": "Ask for tea.",
+    "a": [
+     "我想喝茶，谢谢。",
+     "Wǒ xiǎng hē chá, xièxie.",
+     "I’d like tea, thanks."
+    ]
+   },
+   {
+    "id": "line-hot-how-much-is-it",
+    "q": [
+     "热的还是冷的？",
+     "Rè de háishi lěng de?",
+     "Hot or cold?"
+    ],
+    "cue": "Ask for hot tea and the price.",
+    "a": [
+     "热的。多少钱？",
+     "Rè de. Duōshao qián?",
+     "Hot. How much is it?"
+    ]
+   },
+   {
+    "id": "line-ok-i-ll-have-one-cup",
+    "q": [
+     "十块钱。",
+     "Shí kuài qián.",
+     "Ten yuan."
+    ],
+    "cue": "Ask for one cup.",
+    "a": [
+     "好，我要一杯。",
+     "Hǎo, wǒ yào yì bēi.",
+     "OK, I’ll have one cup."
+    ]
+   }
+  ],
+  "choice": "Switch to iced tea",
+  "branch": [
+   {
+    "id": "option-switch-to-iced-tea",
+    "q": [
+     "冰茶要加糖吗？",
+     "bīng chá yào jiā táng ma?",
+     "Sugar in your iced tea?"
+    ],
+    "cue": "Say no sugar.",
+    "a": [
+     "不要糖，谢谢。",
+     "bú yào táng, xiè xie.",
+     "No sugar, thanks."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "finding-the-station",
+  "title": "Finding the station",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-m-going-to-the-train-station",
+    "q": [
+     "你去哪儿？",
+     "Nǐ qù nǎr?",
+     "Where are you going?"
+    ],
+    "cue": "Say you’re going to the train station.",
+    "a": [
+     "我去火车站。",
+     "Wǒ qù huǒchēzhàn.",
+     "I’m going to the train station."
+    ]
+   },
+   {
+    "id": "line-i-don-t-know-is-it-far",
+    "q": [
+     "你知道怎么走吗？",
+     "Nǐ zhīdào zěnme zǒu ma?",
+     "Do you know the way?"
+    ],
+    "cue": "Say no and ask if it’s far.",
+    "a": [
+     "不知道，远吗？",
+     "Bù zhīdào, yuǎn ma?",
+     "I don’t know. Is it far?"
+    ]
+   },
+   {
+    "id": "line-thank-you-goodbye",
+    "q": [
+     "不远，就在前面。",
+     "Bù yuǎn, jiù zài qiánmiàn.",
+     "It’s close, just ahead."
+    ],
+    "cue": "Thank them and say goodbye.",
+    "a": [
+     "谢谢你，再见！",
+     "Xièxie nǐ, zàijiàn!",
+     "Thank you. Goodbye!"
+    ]
+   }
+  ],
+  "choice": "Check the last train",
+  "branch": [
+   {
+    "id": "option-check-the-last-train",
+    "q": [
+     "对了，你有票吗？",
+     "duì le, nǐ yǒu piào ma?",
+     "By the way, do you have a ticket?"
+    ],
+    "cue": "No. Ask when the last train leaves.",
+    "a": [
+     "没有，最后一班车几点开？",
+     "méi yǒu, zuì hòu yì bān chē jǐ diǎn kāi?",
+     "No. When does the last train leave?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ask-for-a-repeat",
+  "title": "Ask for a repeat",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-sorry-please-say-it-again",
+    "q": [
+     "你听懂了吗？",
+     "Nǐ tīngdǒng le ma?",
+     "Did you understand?"
+    ],
+    "cue": "Apologize and ask them to repeat it.",
+    "a": [
+     "对不起，请再说一遍。",
+     "Duìbuqǐ, qǐng zài shuō yí biàn.",
+     "Sorry, please say it again."
+    ]
+   },
+   {
+    "id": "line-please-speak-a-bit-slower",
+    "q": [
+     "我说得太快了吗？",
+     "Wǒ shuō de tài kuài le ma?",
+     "Was I speaking too fast?"
+    ],
+    "cue": "Ask them to speak a little slower.",
+    "a": [
+     "请说慢一点儿。",
+     "Qǐng shuō màn yìdiǎnr.",
+     "Please speak a bit slower."
+    ]
+   },
+   {
+    "id": "line-now-i-understand-thanks",
+    "q": [
+     "现在呢？",
+     "Xiànzài ne?",
+     "How about now?"
+    ],
+    "cue": "Say you understand now.",
+    "a": [
+     "现在我听懂了，谢谢！",
+     "Xiànzài wǒ tīngdǒng le, xièxie!",
+     "Now I understand, thanks!"
+    ]
+   }
+  ],
+  "choice": "Check what you heard",
+  "branch": [
+   {
+    "id": "option-check-what-you-heard",
+    "q": [
+     "那我们十点见，好吗？",
+     "nà wǒ men shí diǎn jiàn, hǎo ma?",
+     "Then shall we meet at ten?"
+    ],
+    "cue": "Check whether they said ten in the morning.",
+    "a": [
+     "是上午十点吗？",
+     "shì shàng wǔ shí diǎn ma?",
+     "Is that ten in the morning?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "at-a-networking-event",
+  "title": "At a networking event",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-i-m-interning-at-a-bank",
+    "q": [
+     "您好！您在哪儿工作？",
+     "Nín hǎo! Nín zài nǎr gōngzuò?",
+     "Hello! Where do you work?"
+    ],
+    "cue": "Role-play an intern at a bank.",
+    "a": [
+     "我在一家银行实习。",
+     "Wǒ zài yì jiā yínháng shíxí.",
+     "I’m interning at a bank."
+    ]
+   },
+   {
+    "id": "line-i-m-interested-in-the-software-industry",
+    "q": [
+     "您对什么行业感兴趣？",
+     "Nín duì shénme hángyè gǎn xìngqù?",
+     "Which industry interests you?"
+    ],
+    "cue": "Say you’re interested in software.",
+    "a": [
+     "我对软件行业感兴趣。",
+     "Wǒ duì ruǎnjiàn hángyè gǎn xìngqù.",
+     "I’m interested in the software industry."
+    ]
+   },
+   {
+    "id": "line-who-are-your-main-customers",
+    "q": [
+     "我们公司做软件。",
+     "Wǒmen gōngsī zuò ruǎnjiàn.",
+     "Our company makes software."
+    ],
+    "cue": "Ask about their main customers.",
+    "a": [
+     "你们的客户主要是谁？",
+     "Nǐmen de kèhù zhǔyào shì shéi?",
+     "Who are your main customers?"
+    ]
+   }
+  ],
+  "choice": "Explore a market",
+  "branch": [
+   {
+    "id": "option-explore-a-market",
+    "q": [
+     "主要是制造企业。",
+     "zhǔ yào shì zhì zào qǐ yè.",
+     "Mainly manufacturers."
+    ],
+    "cue": "Ask which product sells best.",
+    "a": [
+     "哪种产品卖得最好？",
+     "nǎ zhǒng chǎn pǐn mài de zuì hǎo?",
+     "Which product sells best?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "schedule-a-meeting",
+  "title": "Schedule a meeting",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-i-m-free-in-the-afternoon",
+    "q": [
+     "明天有时间吗？",
+     "Míngtiān yǒu shíjiān ma?",
+     "Are you free tomorrow?"
+    ],
+    "cue": "Say you’re free in the afternoon.",
+    "a": [
+     "我下午有时间。",
+     "Wǒ xiàwǔ yǒu shíjiān.",
+     "I’m free in the afternoon."
+    ]
+   },
+   {
+    "id": "line-could-we-move-it-to-four",
+    "q": [
+     "三点开会，可以吗？",
+     "Sān diǎn kāihuì, kěyǐ ma?",
+     "Can we meet at three?"
+    ],
+    "cue": "Ask to change it to four.",
+    "a": [
+     "能改到四点吗？",
+     "Néng gǎi dào sì diǎn ma?",
+     "Could we move it to four?"
+    ]
+   },
+   {
+    "id": "line-great-see-you-tomorrow-at-four",
+    "q": [
+     "可以，明天下午四点。",
+     "Kěyǐ, míngtiān xiàwǔ sì diǎn.",
+     "Sure, tomorrow at four in the afternoon."
+    ],
+    "cue": "Confirm the new time.",
+    "a": [
+     "好，明天下午四点见！",
+     "Hǎo, míngtiān xiàwǔ sì diǎn jiàn!",
+     "Great, see you tomorrow at four!"
+    ]
+   }
+  ],
+  "choice": "Move the meeting online",
+  "branch": [
+   {
+    "id": "option-move-the-meeting-online",
+    "q": [
+     "改成网上开会可以吗？",
+     "gǎi chéng wǎng shang kāi huì kě yǐ ma?",
+     "Can we meet online instead?"
+    ],
+    "cue": "Agree and confirm the same time.",
+    "a": [
+     "可以，时间不变。",
+     "kě yǐ, shí jiān bú biàn.",
+     "Yes. Same time."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "discuss-a-company",
+  "title": "Discuss a company",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-what-was-the-company-s-revenue-last-year",
+    "q": [
+     "你想了解什么？",
+     "Nǐ xiǎng liǎojiě shénme?",
+     "What would you like to know?"
+    ],
+    "cue": "Ask about last year’s revenue.",
+    "a": [
+     "公司去年的收入是多少？",
+     "Gōngsī qùnián de shōurù shì duōshao?",
+     "What was the company’s revenue last year?"
+    ]
+   },
+   {
+    "id": "line-what-about-profit",
+    "q": [
+     "两千万元人民币。",
+     "Liǎng qiān wàn yuán rénmínbì.",
+     "Twenty million yuan."
+    ],
+    "cue": "Ask about profit.",
+    "a": [
+     "利润呢？",
+     "Lìrùn ne?",
+     "What about profit?"
+    ]
+   },
+   {
+    "id": "line-the-profit-margin-is-ten-percent-right",
+    "q": [
+     "两百万元。",
+     "Liǎng bǎi wàn yuán.",
+     "Two million yuan."
+    ],
+    "cue": "Confirm a ten percent profit margin.",
+    "a": [
+     "利润率是百分之十，对吗？",
+     "Lìrùnlǜ shì bǎi fēn zhī shí, duì ma?",
+     "The profit margin is ten percent, right?"
+    ]
+   }
+  ],
+  "choice": "Compare two years",
+  "branch": [
+   {
+    "id": "option-compare-two-years",
+    "q": [
+     "对，去年是百分之十，前年是百分之八。",
+     "duì, qù nián shì bǎi fēn zhī shí, qián nián shì bǎi fēn zhī bā.",
+     "Right. Ten percent last year, eight the year before."
+    ],
+    "cue": "Describe the change in percentage points.",
+    "a": [
+     "提高了两个百分点。",
+     "tí gāo le liǎng ge bǎi fēn diǎn.",
+     "It rose two percentage points."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "clarify-a-deal-price",
+  "title": "Clarify a deal price",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-what-s-the-acquisition-price",
+    "q": [
+     "我们想收购一家软件公司。",
+     "Wǒmen xiǎng shōugòu yì jiā ruǎnjiàn gōngsī.",
+     "We want to acquire a software company."
+    ],
+    "cue": "Ask the acquisition price.",
+    "a": [
+     "收购价格是多少？",
+     "Shōugòu jiàgé shì duōshao?",
+     "What’s the acquisition price?"
+    ]
+   },
+   {
+    "id": "line-is-that-in-us-dollars",
+    "q": [
+     "两亿五千万。",
+     "Liǎng yì wǔ qiān wàn.",
+     "Two hundred and fifty million."
+    ],
+    "cue": "Ask if the amount is in US dollars.",
+    "a": [
+     "是美元吗？",
+     "Shì Měiyuán ma?",
+     "Is that in US dollars?"
+    ]
+   },
+   {
+    "id": "line-250-million-yuan-right",
+    "q": [
+     "不是，是人民币。",
+     "Bú shì, shì rénmínbì.",
+     "No, it’s in yuan."
+    ],
+    "cue": "Confirm the price and currency.",
+    "a": [
+     "两亿五千万元人民币，对吗？",
+     "Liǎng yì wǔ qiān wàn yuán rénmínbì, duì ma?",
+     "250 million yuan, right?"
+    ]
+   }
+  ],
+  "choice": "Confirm the next step",
+  "branch": [
+   {
+    "id": "option-confirm-the-next-step",
+    "q": [
+     "对，还要看什么？",
+     "duì, hái yào kàn shén me?",
+     "Correct. What else should we look at?"
+    ],
+    "cue": "Ask to see the contract first.",
+    "a": [
+     "我想先看看合同。",
+     "wǒ xiǎng xiān kàn kan hé tong.",
+     "I would like to see the contract first."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "family-photo",
+  "title": "Family photo",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-yes-this-is-my-older-sister",
+    "q": [
+     "这是你家吗？",
+     "zhè shì nǐ jiā ma?",
+     "Is that your family?"
+    ],
+    "cue": "Point out your older sister.",
+    "a": [
+     "对，这是我姐姐。",
+     "duì, zhè shì wǒ jiě jie.",
+     "Yes, this is my older sister."
+    ]
+   },
+   {
+    "id": "line-she-works-at-the-hospital",
+    "q": [
+     "她在哪儿工作？",
+     "tā zài nǎr gōng zuò?",
+     "Where does she work?"
+    ],
+    "cue": "At the hospital.",
+    "a": [
+     "她在医院工作。",
+     "tā zài yī yuàn gōng zuò.",
+     "She works at the hospital."
+    ]
+   },
+   {
+    "id": "line-no-i-m-a-student",
+    "q": [
+     "你也是医生吗？",
+     "nǐ yě shì yī shēng ma?",
+     "Are you a doctor too?"
+    ],
+    "cue": "Say you're a student.",
+    "a": [
+     "不是，我是学生。",
+     "bú shì, wǒ shì xué shēng.",
+     "No, I'm a student."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "what-time-is-class",
+  "title": "What time is class?",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-yes-we-have-class-this-morning",
+    "q": [
+     "今天有课吗？",
+     "jīn tiān yǒu kè ma?",
+     "Is there class today?"
+    ],
+    "cue": "Yes, in the morning.",
+    "a": [
+     "有，上午有课。",
+     "yǒu, shàng wǔ yǒu kè.",
+     "Yes, we have class this morning."
+    ]
+   },
+   {
+    "id": "line-nine",
+    "q": [
+     "几点上课？",
+     "jǐ diǎn shàng kè?",
+     "When does it start?"
+    ],
+    "cue": "At nine.",
+    "a": [
+     "九点。",
+     "jiǔ diǎn.",
+     "Nine."
+    ]
+   },
+   {
+    "id": "line-let-s-wait-five-minutes",
+    "q": [
+     "现在八点半，走吗？",
+     "xiàn zài bā diǎn bàn, zǒu ma?",
+     "It's eight thirty. Shall we go?"
+    ],
+    "cue": "Ask to wait five minutes.",
+    "a": [
+     "等五分钟吧。",
+     "děng wǔ fēn zhōng ba.",
+     "Let's wait five minutes."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "buying-fruit",
+  "title": "Buying fruit",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-how-much-for-half-a-kilo-of-apples",
+    "q": [
+     "您要点儿什么？",
+     "nín yào diǎnr shén me?",
+     "What would you like?"
+    ],
+    "cue": "Ask how much apples cost.",
+    "a": [
+     "苹果多少钱一斤？",
+     "píng guǒ duō shao qián yì jīn?",
+     "How much for half a kilo of apples?"
+    ]
+   },
+   {
+    "id": "line-one-kilo-please",
+    "q": [
+     "一斤六块，要几斤？",
+     "yì jīn liù kuài, yào jǐ jīn?",
+     "Six yuan per half kilo. How much do you want?"
+    ],
+    "cue": "Ask for a kilo.",
+    "a": [
+     "我要两斤。",
+     "wǒ yào liǎng jīn.",
+     "One kilo, please."
+    ]
+   },
+   {
+    "id": "line-no-thanks-twelve-in-all-right",
+    "q": [
+     "还要香蕉吗？",
+     "hái yào xiāng jiāo ma?",
+     "Any bananas?"
+    ],
+    "cue": "Decline and check the total.",
+    "a": [
+     "不要了，一共十二块，对吗？",
+     "bú yào le, yí gòng shí èr kuài, duì ma?",
+     "No thanks. Twelve in all, right?"
+    ]
+   }
+  ],
+  "choice": "Consider a second fruit",
+  "branch": [
+   {
+    "id": "option-consider-a-second-fruit",
+    "q": [
+     "橙子一斤八块，来点儿吗？",
+     "chéng zi yì jīn bā kuài, lái diǎnr ma?",
+     "Oranges are eight yuan per half kilo. Want some?"
+    ],
+    "cue": "Ask for half a kilo.",
+    "a": [
+     "来一斤吧。",
+     "lái yì jīn ba.",
+     "Half a kilo, please."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "a-rainy-morning",
+  "title": "A rainy morning",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-it-s-raining-outside",
+    "q": [
+     "今天天气怎么样？",
+     "jīn tiān tiān qì zěn me yàng?",
+     "What's the weather like today?"
+    ],
+    "cue": "It's raining.",
+    "a": [
+     "外面在下雨。",
+     "wài miàn zài xià yǔ.",
+     "It's raining outside."
+    ]
+   },
+   {
+    "id": "line-let-s-go-tomorrow",
+    "q": [
+     "那还去公园吗？",
+     "nà hái qù gōng yuán ma?",
+     "Still going to the park?"
+    ],
+    "cue": "Suggest tomorrow.",
+    "a": [
+     "明天去吧。",
+     "míng tiān qù ba.",
+     "Let's go tomorrow."
+    ]
+   },
+   {
+    "id": "line-let-s-meet-at-the-gate-at-nine",
+    "q": [
+     "明天几点见？",
+     "míng tiān jǐ diǎn jiàn?",
+     "When shall we meet tomorrow?"
+    ],
+    "cue": "Suggest nine at the entrance.",
+    "a": [
+     "九点在门口见。",
+     "jiǔ diǎn zài mén kǒu jiàn.",
+     "Let's meet at the gate at nine."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "lunch-order",
+  "title": "Lunch order",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-two",
+    "q": [
+     "几位？",
+     "jǐ wèi?",
+     "How many people?"
+    ],
+    "cue": "Two.",
+    "a": [
+     "两位。",
+     "liǎng wèi.",
+     "Two."
+    ]
+   },
+   {
+    "id": "line-two-bowls-of-noodles-thanks",
+    "q": [
+     "吃点儿什么？",
+     "chī diǎnr shén me?",
+     "What would you like to eat?"
+    ],
+    "cue": "Order two bowls of noodles.",
+    "a": [
+     "两碗面，谢谢。",
+     "liǎng wǎn miàn, xiè xie.",
+     "Two bowls of noodles, thanks."
+    ]
+   },
+   {
+    "id": "line-two-pairs-thanks",
+    "q": [
+     "要筷子吗？",
+     "yào kuài zi ma?",
+     "Need chopsticks?"
+    ],
+    "cue": "Request two pairs.",
+    "a": [
+     "要两双，谢谢。",
+     "yào liǎng shuāng, xiè xie.",
+     "Two pairs, thanks."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-call-home",
+  "title": "A call home",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-m-at-school",
+    "q": [
+     "喂，你在哪儿？",
+     "wèi, nǐ zài nǎr?",
+     "Hello, where are you?"
+    ],
+    "cue": "You're at school.",
+    "a": [
+     "我在学校。",
+     "wǒ zài xué xiào.",
+     "I'm at school."
+    ]
+   },
+   {
+    "id": "line-i-m-reading",
+    "q": [
+     "你在做什么？",
+     "nǐ zài zuò shén me?",
+     "What are you doing?"
+    ],
+    "cue": "You're reading.",
+    "a": [
+     "我在看书。",
+     "wǒ zài kàn shū.",
+     "I'm reading."
+    ]
+   },
+   {
+    "id": "line-right-after-class",
+    "q": [
+     "几点回家？",
+     "jǐ diǎn huí jiā?",
+     "When are you coming home?"
+    ],
+    "cue": "After class.",
+    "a": [
+     "下课就回家。",
+     "xià kè jiù huí jiā.",
+     "Right after class."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-train-ticket",
+  "title": "A train ticket",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-d-like-a-ticket-to-shanghai",
+    "q": [
+     "去哪儿？",
+     "qù nǎr?",
+     "Where to?"
+    ],
+    "cue": "Ask for a ticket to Shanghai.",
+    "a": [
+     "我要一张去上海的票。",
+     "wǒ yào yì zhāng qù shàng hǎi de piào.",
+     "I'd like a ticket to Shanghai."
+    ]
+   },
+   {
+    "id": "line-tomorrow-morning",
+    "q": [
+     "哪天走？",
+     "nǎ tiān zǒu?",
+     "What day are you leaving?"
+    ],
+    "cue": "Tomorrow morning.",
+    "a": [
+     "明天上午。",
+     "míng tiān shàng wǔ.",
+     "Tomorrow morning."
+    ]
+   },
+   {
+    "id": "line-is-there-one-at-nine",
+    "q": [
+     "八点的行吗？",
+     "bā diǎn de xíng ma?",
+     "Would eight work?"
+    ],
+    "cue": "Ask about a later one.",
+    "a": [
+     "有九点的吗？",
+     "yǒu jiǔ diǎn de ma?",
+     "Is there one at nine?"
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "checked-luggage",
+  "title": "Checked luggage",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-here-you-are",
+    "q": [
+     "请给我看一下护照？",
+     "qǐng gěi wǒ kàn yí xià hù zhào?",
+     "May I see your passport?"
+    ],
+    "cue": "Hand it over.",
+    "a": [
+     "给您。",
+     "gěi nín.",
+     "Here you are."
+    ]
+   },
+   {
+    "id": "line-just-one",
+    "q": [
+     "您带了几个箱子？",
+     "nín dài le jǐ ge xiāng zi?",
+     "How many bags do you have?"
+    ],
+    "cue": "Just one.",
+    "a": [
+     "只有一个。",
+     "zhǐ yǒu yí ge.",
+     "Just one."
+    ]
+   },
+   {
+    "id": "line-i-d-like-to-sit-by-the-window",
+    "q": [
+     "想坐哪儿？",
+     "xiǎng zuò nǎr?",
+     "Where would you like to sit?"
+    ],
+    "cue": "Ask for a window seat.",
+    "a": [
+     "我想靠窗坐。",
+     "wǒ xiǎng kào chuāng zuò.",
+     "I'd like to sit by the window."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "in-the-hotel",
+  "title": "In the hotel",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-yes-my-surname-s-wang",
+    "q": [
+     "您有预订吗？",
+     "nín yǒu yù dìng ma?",
+     "Do you have a reservation?"
+    ],
+    "cue": "Yes, under Wang.",
+    "a": [
+     "有，我姓王。",
+     "yǒu, wǒ xìng wáng.",
+     "Yes, my surname's Wang."
+    ]
+   },
+   {
+    "id": "line-three-days",
+    "q": [
+     "您住几天？",
+     "nín zhù jǐ tiān?",
+     "How long are you staying?"
+    ],
+    "cue": "Three days.",
+    "a": [
+     "住三天。",
+     "zhù sān tiān.",
+     "Three days."
+    ]
+   },
+   {
+    "id": "line-sure-is-there-an-elevator",
+    "q": [
+     "五楼可以吗？",
+     "wǔ lóu kě yǐ ma?",
+     "Is the fifth floor OK?"
+    ],
+    "cue": "Ask about the elevator.",
+    "a": [
+     "可以，有电梯吗？",
+     "kě yǐ, yǒu diàn tī ma?",
+     "Sure. Is there an elevator?"
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "the-wrong-color",
+  "title": "The wrong color",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-this-one-s-too-big",
+    "q": [
+     "这件怎么样？",
+     "zhè jiàn zěn me yàng?",
+     "How about this one?"
+    ],
+    "cue": "Too big.",
+    "a": [
+     "这件太大了。",
+     "zhè jiàn tài dà le.",
+     "This one's too big."
+    ]
+   },
+   {
+    "id": "line-can-i-try-it-on",
+    "q": [
+     "小一点的只有红色。",
+     "xiǎo yì diǎn de zhǐ yǒu hóng sè.",
+     "The smaller one only comes in red."
+    ],
+    "cue": "Ask to try it on.",
+    "a": [
+     "我能试试吗？",
+     "wǒ néng shì shi ma?",
+     "Can I try it on?"
+    ]
+   },
+   {
+    "id": "line-it-fits-how-much-is-it",
+    "q": [
+     "现在合适吗？",
+     "xiàn zài hé shì ma?",
+     "Does it fit now?"
+    ],
+    "cue": "Yes, ask the price.",
+    "a": [
+     "合适，多少钱？",
+     "hé shì, duō shao qián?",
+     "It fits. How much is it?"
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "plans-after-class",
+  "title": "Plans after class",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-m-free-saturday",
+    "q": [
+     "周末有空吗？",
+     "zhōu mò yǒu kòng ma?",
+     "Are you free this weekend?"
+    ],
+    "cue": "Say Saturday works.",
+    "a": [
+     "星期六有空。",
+     "xīng qī liù yǒu kòng.",
+     "I'm free Saturday."
+    ]
+   },
+   {
+    "id": "line-let-s-play-basketball",
+    "q": [
+     "一起打球怎么样？",
+     "yì qǐ dǎ qiú zěn me yàng?",
+     "How about playing ball?"
+    ],
+    "cue": "Suggest basketball.",
+    "a": [
+     "打篮球吧。",
+     "dǎ lán qiú ba.",
+     "Let's play basketball."
+    ]
+   },
+   {
+    "id": "line-then-let-s-go-to-the-gym",
+    "q": [
+     "要是下雨呢？",
+     "yào shì xià yǔ ne?",
+     "What if it rains?"
+    ],
+    "cue": "Move indoors.",
+    "a": [
+     "那就去体育馆。",
+     "nà jiù qù tǐ yù guǎn.",
+     "Then let's go to the gym."
+    ]
+   }
+  ],
+  "choice": "Go along with a new plan",
+  "branch": [
+   {
+    "id": "option-go-along-with-a-new-plan",
+    "q": [
+     "那去看电影怎么样？",
+     "nà qù kàn diàn yǐng zěn me yàng?",
+     "How about seeing a movie instead?"
+    ],
+    "cue": "Ask what time it starts.",
+    "a": [
+     "好，几点开始？",
+     "hǎo, jǐ diǎn kāi shǐ?",
+     "Sure, when does it start?"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "checking-in-on-a-friend",
+  "title": "Checking in on a friend",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-ve-got-a-cold",
+    "q": [
+     "今天怎么没来？",
+     "jīn tiān zěn me méi lái?",
+     "Why didn't you come today?"
+    ],
+    "cue": "You have a cold.",
+    "a": [
+     "我感冒了。",
+     "wǒ gǎn mào le.",
+     "I've got a cold."
+    ]
+   },
+   {
+    "id": "line-i-went-this-morning",
+    "q": [
+     "去医院了吗？",
+     "qù yī yuàn le ma?",
+     "Did you go to the hospital?"
+    ],
+    "cue": "You went this morning.",
+    "a": [
+     "上午去了。",
+     "shàng wǔ qù le.",
+     "I went this morning."
+    ]
+   },
+   {
+    "id": "line-much-better-thank-you",
+    "q": [
+     "现在好点儿了吗？",
+     "xiàn zài hǎo diǎnr le ma?",
+     "Any better now?"
+    ],
+    "cue": "Yes. Thank your friend.",
+    "a": [
+     "好多了，谢谢你。",
+     "hǎo duō le, xiè xie nǐ.",
+     "Much better, thank you."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-lost-phone",
+  "title": "A lost phone",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-ve-lost-my-phone",
+    "q": [
+     "你在找什么？",
+     "nǐ zài zhǎo shén me?",
+     "What are you looking for?"
+    ],
+    "cue": "You lost your phone.",
+    "a": [
+     "我的手机丢了。",
+     "wǒ de shǒu jī diū le.",
+     "I've lost my phone."
+    ]
+   },
+   {
+    "id": "line-in-the-classroom",
+    "q": [
+     "最后在哪儿用的？",
+     "zuì hòu zài nǎr yòng de?",
+     "Where did you last use it?"
+    ],
+    "cue": "In the classroom.",
+    "a": [
+     "在教室里。",
+     "zài jiào shì lǐ.",
+     "In the classroom."
+    ]
+   },
+   {
+    "id": "line-yes-i-can-hear-it",
+    "q": [
+     "我给你打个电话吧？",
+     "wǒ gěi nǐ dǎ ge diàn huà ba?",
+     "Shall I call you?"
+    ],
+    "cue": "Accept, then say you hear it.",
+    "a": [
+     "好，我听见了！",
+     "hǎo, wǒ tīng jiàn le!",
+     "Yes. I can hear it!"
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "finding-a-book",
+  "title": "Finding a book",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-d-like-to-borrow-a-dictionary",
+    "q": [
+     "你想借什么书？",
+     "nǐ xiǎng jiè shén me shū?",
+     "What book do you want to borrow?"
+    ],
+    "cue": "A dictionary.",
+    "a": [
+     "我想借一本词典。",
+     "wǒ xiǎng jiè yì běn cí diǎn.",
+     "I'd like to borrow a dictionary."
+    ]
+   },
+   {
+    "id": "line-yes-how-long-can-i-keep-it",
+    "q": [
+     "汉语词典吗？",
+     "hàn yǔ cí diǎn ma?",
+     "A Chinese dictionary?"
+    ],
+    "cue": "Confirm, then ask about the loan period.",
+    "a": [
+     "对，能借多久？",
+     "duì, néng jiè duō jiǔ?",
+     "Yes. How long can I keep it?"
+    ]
+   },
+   {
+    "id": "line-sure-i-ll-return-it-next-week",
+    "q": [
+     "两周，可以吗？",
+     "liǎng zhōu, kě yǐ ma?",
+     "Two weeks, OK?"
+    ],
+    "cue": "Promise to return it next week.",
+    "a": [
+     "可以，我下周还书。",
+     "kě yǐ, wǒ xià zhōu huán shū.",
+     "Sure, I'll return it next week."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "which-way-across",
+  "title": "Which way across?",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-d-like-to-go-to-the-bank",
+    "q": [
+     "你要去哪儿？",
+     "nǐ yào qù nǎr?",
+     "Where are you heading?"
+    ],
+    "cue": "Find the bank.",
+    "a": [
+     "我想去银行。",
+     "wǒ xiǎng qù yín háng.",
+     "I'd like to go to the bank."
+    ]
+   },
+   {
+    "id": "line-yes-do-i-go-left",
+    "q": [
+     "看到前面的红绿灯了吗？",
+     "kàn dào qián miàn de hóng lǜ dēng le ma?",
+     "See the traffic lights ahead?"
+    ],
+    "cue": "Yes. Ask whether to turn left.",
+    "a": [
+     "看到了，往左走吗？",
+     "kàn dào le, wǎng zuǒ zǒu ma?",
+     "Yes. Do I go left?"
+    ]
+   },
+   {
+    "id": "line-got-it-turn-right",
+    "q": [
+     "别往左，往右走。",
+     "bié wǎng zuǒ, wǎng yòu zǒu.",
+     "Go right, not left."
+    ],
+    "cue": "Confirm the correction.",
+    "a": [
+     "明白了，右转。",
+     "míng bai le, yòu zhuǎn.",
+     "Got it. Turn right."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "new-year-at-home",
+  "title": "New Year at home",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-at-my-parents-house",
+    "q": [
+     "你们在哪儿过年？",
+     "nǐ men zài nǎr guò nián?",
+     "Where do you spend Chinese New Year?"
+    ],
+    "cue": "At your parents' home.",
+    "a": [
+     "在我父母家。",
+     "zài wǒ fù mǔ jiā.",
+     "At my parents' house."
+    ]
+   },
+   {
+    "id": "line-usually-dumplings",
+    "q": [
+     "你们吃什么？",
+     "nǐ men chī shén me?",
+     "What do you eat?"
+    ],
+    "cue": "Usually dumplings.",
+    "a": [
+     "一般吃饺子。",
+     "yì bān chī jiǎo zi.",
+     "Usually dumplings."
+    ]
+   },
+   {
+    "id": "line-our-whole-family-makes-them-together",
+    "q": [
+     "谁包饺子？",
+     "shéi bāo jiǎo zi?",
+     "Who makes them?"
+    ],
+    "cue": "Everyone helps.",
+    "a": [
+     "我们全家一起包。",
+     "wǒ men quán jiā yì qǐ bāo.",
+     "Our whole family makes them together."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "the-school-play",
+  "title": "The school play",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-m-singing-at-the-show",
+    "q": [
+     "听说你要表演。",
+     "tīng shuō nǐ yào biǎo yǎn.",
+     "I hear you're going to perform."
+    ],
+    "cue": "You will sing at the show.",
+    "a": [
+     "我要在晚会上唱歌。",
+     "wǒ yào zài wǎn huì shàng chàng gē.",
+     "I'm singing at the show."
+    ]
+   },
+   {
+    "id": "line-i-m-singing-with-a-classmate",
+    "q": [
+     "一个人唱吗？",
+     "yí gè rén chàng ma?",
+     "Singing alone?"
+    ],
+    "cue": "With a classmate.",
+    "a": [
+     "我跟同学一起唱。",
+     "wǒ gēn tóng xué yì qǐ chàng.",
+     "I'm singing with a classmate."
+    ]
+   },
+   {
+    "id": "line-no-you-re-welcome-to-come",
+    "q": [
+     "需要门票吗？",
+     "xū yào mén piào ma?",
+     "Do I need a ticket?"
+    ],
+    "cue": "It's free. Invite them.",
+    "a": [
+     "不用，欢迎你来。",
+     "bú yòng, huān yíng nǐ lái.",
+     "No, you're welcome to come."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-quieter-neighborhood",
+  "title": "A quieter neighborhood",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-because-it-s-too-noisy-here",
+    "q": [
+     "为什么想搬家？",
+     "wèi shén me xiǎng bān jiā?",
+     "Why do you want to move?"
+    ],
+    "cue": "Because it's noisy.",
+    "a": [
+     "因为这里太吵了。",
+     "yīn wèi zhè lǐ tài chǎo le.",
+     "Because it's too noisy here."
+    ]
+   },
+   {
+    "id": "line-it-s-only-ten-minutes-on-foot",
+    "q": [
+     "新家离学校远吗？",
+     "xīn jiā lí xué xiào yuǎn ma?",
+     "Is your new home far from school?"
+    ],
+    "cue": "A ten-minute walk.",
+    "a": [
+     "走路只要十分钟。",
+     "zǒu lù zhǐ yào shí fēn zhōng.",
+     "It's only ten minutes on foot."
+    ]
+   },
+   {
+    "id": "line-i-plan-to-walk-to-help-the-environment",
+    "q": [
+     "那还开车吗？",
+     "nà hái kāi chē ma?",
+     "Will you still drive then?"
+    ],
+    "cue": "Walk to reduce pollution.",
+    "a": [
+     "我打算走路，保护环境。",
+     "wǒ dǎ suàn zǒu lù, bǎo hù huán jìng.",
+     "I plan to walk to help the environment."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "homework-first",
+  "title": "Homework first",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-he-does-homework-first",
+    "q": [
+     "孩子放学后做什么？",
+     "hái zi fàng xué hòu zuò shén me?",
+     "What does your child do after school?"
+    ],
+    "cue": "Homework first.",
+    "a": [
+     "他先做作业。",
+     "tā xiān zuò zuò yè.",
+     "He does homework first."
+    ]
+   },
+   {
+    "id": "line-then-he-goes-to-play-soccer",
+    "q": [
+     "然后呢？",
+     "rán hòu ne?",
+     "And then?"
+    ],
+    "cue": "Plays soccer.",
+    "a": [
+     "然后去踢足球。",
+     "rán hòu qù tī zú qiú.",
+     "Then he goes to play soccer."
+    ]
+   },
+   {
+    "id": "line-his-brother-teaches-him",
+    "q": [
+     "谁教他踢球？",
+     "shéi jiāo tā tī qiú?",
+     "Who teaches him soccer?"
+    ],
+    "cue": "His older brother.",
+    "a": [
+     "他哥哥教他。",
+     "tā gē ge jiāo tā.",
+     "His brother teaches him."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "two-departments",
+  "title": "Two departments",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-yes-i-m-the-new-analyst",
+    "q": [
+     "您是新同事吗？",
+     "nín shì xīn tóng shì ma?",
+     "Are you a new colleague?"
+    ],
+    "cue": "Introduce yourself as an analyst.",
+    "a": [
+     "对，我是新来的分析师。",
+     "duì, wǒ shì xīn lái de fēn xī shī.",
+     "Yes, I'm the new analyst."
+    ]
+   },
+   {
+    "id": "line-i-m-in-charge-of-m-a",
+    "q": [
+     "您负责什么业务？",
+     "nín fù zé shén me yè wù?",
+     "What business are you responsible for?"
+    ],
+    "cue": "Mergers and acquisitions.",
+    "a": [
+     "我负责并购。",
+     "wǒ fù zé bìng gòu.",
+     "I'm in charge of M&A."
+    ]
+   },
+   {
+    "id": "line-mainly-manufacturing",
+    "q": [
+     "主要看什么行业？",
+     "zhǔ yào kàn shén me háng yè?",
+     "Which sector do you focus on?"
+    ],
+    "cue": "Manufacturing.",
+    "a": [
+     "主要看制造业。",
+     "zhǔ yào kàn zhì zào yè.",
+     "Mainly manufacturing."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-software-demo",
+  "title": "A software demo",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-we-make-industrial-software",
+    "q": [
+     "你们的产品是什么？",
+     "nǐ men de chǎn pǐn shì shén me?",
+     "What's your product?"
+    ],
+    "cue": "Industrial software.",
+    "a": [
+     "我们做工业软件。",
+     "wǒ men zuò gōng yè ruǎn jiàn.",
+     "We make industrial software."
+    ]
+   },
+   {
+    "id": "line-mainly-manufacturers",
+    "q": [
+     "主要客户是谁？",
+     "zhǔ yào kè hù shì shéi?",
+     "Who are your main clients?"
+    ],
+    "cue": "Manufacturers.",
+    "a": [
+     "主要是制造企业。",
+     "zhǔ yào shì zhì zào qǐ yè.",
+     "Mainly manufacturers."
+    ]
+   },
+   {
+    "id": "line-sure-how-about-friday",
+    "q": [
+     "能安排一次介绍吗？",
+     "néng ān pái yí cì jiè shào ma?",
+     "Can you arrange a presentation?"
+    ],
+    "cue": "Offer Friday.",
+    "a": [
+     "可以，周五怎么样？",
+     "kě yǐ, zhōu wǔ zěn me yàng?",
+     "Sure. How about Friday?"
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "two-different-numbers",
+  "title": "Two different numbers",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-no-it-was-250-million",
+    "q": [
+     "去年的收入是两千五百万吗？",
+     "qù nián de shōu rù shì liǎng qiān wǔ bǎi wàn ma?",
+     "Was last year's revenue 25 million?"
+    ],
+    "cue": "Correct it to 250 million.",
+    "a": [
+     "不是，是两亿五千万。",
+     "bú shì, shì liǎng yì wǔ qiān wàn.",
+     "No, it was 250 million."
+    ]
+   },
+   {
+    "id": "line-that-was-profit",
+    "q": [
+     "那两千五百万是什么？",
+     "nà liǎng qiān wǔ bǎi wàn shì shén me?",
+     "Then what's the 25 million?"
+    ],
+    "cue": "It was profit.",
+    "a": [
+     "那是利润。",
+     "nà shì lì rùn.",
+     "That was profit."
+    ]
+   },
+   {
+    "id": "line-yes-the-profit-margin-was-ten-percent",
+    "q": [
+     "都是人民币吗？",
+     "dōu shì rén mín bì ma?",
+     "Both amounts in yuan?"
+    ],
+    "cue": "Confirm and state the margin.",
+    "a": [
+     "对，利润率是百分之十。",
+     "duì, lì rùn lǜ shì bǎi fēn zhī shí.",
+     "Yes, the profit margin was ten percent."
+    ]
+   }
+  ],
+  "choice": "Check the valuation too",
+  "branch": [
+   {
+    "id": "option-check-the-valuation-too",
+    "q": [
+     "估值也是两亿五千万吗？",
+     "gū zhí yě shì liǎng yì wǔ qiān wàn ma?",
+     "Is the valuation also 250 million?"
+    ],
+    "cue": "Explain that this was revenue.",
+    "a": [
+     "不是，那是收入。",
+     "bú shì, nà shì shōu rù.",
+     "No, that was revenue."
+    ]
+   }
+  ]
+ },
+ {
+  "id": "moving-a-call",
+  "title": "Moving a call",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-not-today-tomorrow-works",
+    "q": [
+     "客户今天有时间吗？",
+     "kè hù jīn tiān yǒu shí jiān ma?",
+     "Is the client free today?"
+    ],
+    "cue": "No, tomorrow works.",
+    "a": [
+     "今天没有，明天可以。",
+     "jīn tiān méi yǒu, míng tiān kě yǐ.",
+     "Not today, tomorrow works."
+    ]
+   },
+   {
+    "id": "line-if-it-rains-we-ll-meet-online",
+    "q": [
+     "如果明天下雨呢？",
+     "rú guǒ míng tiān xià yǔ ne?",
+     "What if it rains tomorrow?"
+    ],
+    "cue": "Meet online.",
+    "a": [
+     "如果下雨，我们就上网开会。",
+     "rú guǒ xià yǔ, wǒ men jiù shàng wǎng kāi huì.",
+     "If it rains, we'll meet online."
+    ]
+   },
+   {
+    "id": "line-i-ll-do-it",
+    "q": [
+     "谁发邮件？",
+     "shéi fā yóu jiàn?",
+     "Who will email?"
+    ],
+    "cue": "Volunteer.",
+    "a": [
+     "我来发吧。",
+     "wǒ lái fā ba.",
+     "I'll do it."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-valuation-question",
+  "title": "A valuation question",
+  "biz": true,
+  "turns": [
+   {
+    "id": "line-250-million-yuan",
+    "q": [
+     "估值是多少？",
+     "gū zhí shì duō shao?",
+     "What's the valuation?"
+    ],
+    "cue": "250 million yuan.",
+    "a": [
+     "两亿五千万元人民币。",
+     "liǎng yì wǔ qiān wàn yuán rén mín bì.",
+     "250 million yuan."
+    ]
+   },
+   {
+    "id": "line-no-the-price-isn-t-set-yet",
+    "q": [
+     "这是交易价格吗？",
+     "zhè shì jiāo yì jià gé ma?",
+     "Is that the deal price?"
+    ],
+    "cue": "Say the price isn't set.",
+    "a": [
+     "不是，价格还没定。",
+     "bú shì, jià gé hái méi dìng.",
+     "No, the price isn't set yet."
+    ]
+   },
+   {
+    "id": "line-please-send-last-year-s-cash-flow-figures",
+    "q": [
+     "还需要什么？",
+     "hái xū yào shén me?",
+     "What else do we need?"
+    ],
+    "cue": "Ask for last year's cash flow.",
+    "a": [
+     "请给我去年的现金流数据。",
+     "qǐng gěi wǒ qù nián de xiàn jīn liú shù jù.",
+     "Please send last year's cash flow figures."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "an-introduction-at-school",
+  "title": "An introduction at school",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-my-surname-is-li",
+    "q": [
+     "请问，您贵姓？",
+     "qǐng wèn, nín guì xìng?",
+     "May I ask your surname?"
+    ],
+    "cue": "Your surname is Li.",
+    "a": [
+     "我姓李。",
+     "wǒ xìng lǐ.",
+     "My surname is Li."
+    ]
+   },
+   {
+    "id": "line-i-teach-mandarin",
+    "q": [
+     "李老师，您教什么？",
+     "lǐ lǎo shī, nín jiāo shén me?",
+     "Teacher Li, what do you teach?"
+    ],
+    "cue": "You teach Chinese.",
+    "a": [
+     "我教汉语。",
+     "wǒ jiāo hàn yǔ.",
+     "I teach Mandarin."
+    ]
+   },
+   {
+    "id": "line-of-course",
+    "q": [
+     "我可以叫您李老师吗？",
+     "wǒ kě yǐ jiào nín lǐ lǎo shī ma?",
+     "May I call you Teacher Li?"
+    ],
+    "cue": "Invite them to do so.",
+    "a": [
+     "当然可以。",
+     "dāng rán kě yǐ.",
+     "Of course."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "a-table-for-friends",
+  "title": "A table for friends",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-how-about-dumplings",
+    "q": [
+     "今天吃什么？",
+     "jīn tiān chī shén me?",
+     "What shall we eat today?"
+    ],
+    "cue": "Suggest dumplings.",
+    "a": [
+     "吃饺子吧？",
+     "chī jiǎo zi ba?",
+     "How about dumplings?"
+    ]
+   },
+   {
+    "id": "line-yes-please-give-me-a-spoon-too",
+    "q": [
+     "你用筷子吗？",
+     "nǐ yòng kuài zi ma?",
+     "Do you use chopsticks?"
+    ],
+    "cue": "Yes, and ask for a spoon too.",
+    "a": [
+     "用，请再给我一个勺子。",
+     "yòng, qǐng zài gěi wǒ yí ge sháo zi.",
+     "Yes, please give me a spoon too."
+    ]
+   },
+   {
+    "id": "line-a-pot-of-green-tea-please",
+    "q": [
+     "喝点儿什么茶？",
+     "hē diǎnr shén me chá?",
+     "What kind of tea would you like?"
+    ],
+    "cue": "Order a pot of green tea.",
+    "a": [
+     "来一壶绿茶吧。",
+     "lái yì hú lǜ chá ba.",
+     "A pot of green tea, please."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "match-day",
+  "title": "Match day",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-there-s-a-tennis-match",
+    "q": [
+     "周六有什么比赛？",
+     "zhōu liù yǒu shén me bǐ sài?",
+     "What match is on Saturday?"
+    ],
+    "cue": "It is a tennis match.",
+    "a": [
+     "有一场网球比赛。",
+     "yǒu yì chǎng wǎng qiú bǐ sài.",
+     "There’s a tennis match."
+    ]
+   },
+   {
+    "id": "line-two-students-from-our-school",
+    "q": [
+     "谁参加？",
+     "shéi cān jiā?",
+     "Who’s taking part?"
+    ],
+    "cue": "Two students from your school.",
+    "a": [
+     "我们学校的两名学生。",
+     "wǒ men xué xiào de liǎng míng xué shēng.",
+     "Two students from our school."
+    ]
+   },
+   {
+    "id": "line-at-the-courts-behind-the-gym",
+    "q": [
+     "在哪儿比赛？",
+     "zài nǎr bǐ sài?",
+     "Where will they play?"
+    ],
+    "cue": "At the courts behind the gym.",
+    "a": [
+     "在体育馆后面的球场。",
+     "zài tǐ yù guǎn hòu miàn de qiú chǎng.",
+     "At the courts behind the gym."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "getting-around-town",
+  "title": "Getting around town",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-a-lot-a-new-subway-line-opened",
+    "q": [
+     "你们这里变化大吗？",
+     "nǐ men zhè lǐ biàn huà dà ma?",
+     "Has your area changed much?"
+    ],
+    "cue": "Yes, a new subway line opened.",
+    "a": [
+     "很大，新开了一条地铁线。",
+     "hěn dà, xīn kāi le yì tiáo dì tiě xiàn.",
+     "A lot. A new subway line opened."
+    ]
+   },
+   {
+    "id": "line-by-bus-it-took-an-hour",
+    "q": [
+     "以前你怎么上班？",
+     "yǐ qián nǐ zěn me shàng bān?",
+     "How did you get to work before?"
+    ],
+    "cue": "By bus. It took an hour.",
+    "a": [
+     "坐公交车，要一个小时。",
+     "zuò gōng jiāo chē, yào yí ge xiǎo shí.",
+     "By bus. It took an hour."
+    ]
+   },
+   {
+    "id": "line-now-it-only-takes-twenty-minutes-by-subway",
+    "q": [
+     "现在呢？",
+     "xiàn zài ne?",
+     "And now?"
+    ],
+    "cue": "Only twenty minutes by subway.",
+    "a": [
+     "现在坐地铁只要二十分钟。",
+     "xiàn zài zuò dì tiě zhǐ yào èr shí fēn zhōng.",
+     "Now it only takes twenty minutes by subway."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ },
+ {
+  "id": "spring-in-the-north",
+  "title": "Spring in the north",
+  "biz": false,
+  "turns": [
+   {
+    "id": "line-i-like-spring-best",
+    "q": [
+     "你最喜欢哪个季节？",
+     "nǐ zuì xǐ huan nǎ ge jì jié?",
+     "Which season do you like best?"
+    ],
+    "cue": "You like spring.",
+    "a": [
+     "我最喜欢春天。",
+     "wǒ zuì xǐ huan chūn tiān.",
+     "I like spring best."
+    ]
+   },
+   {
+    "id": "line-it-s-often-windy-here",
+    "q": [
+     "北方的春天怎么样？",
+     "běi fāng de chūn tiān zěn me yàng?",
+     "What’s spring like in the north?"
+    ],
+    "cue": "Say there is a lot of wind where you live.",
+    "a": [
+     "我们这里常常刮风。",
+     "wǒ men zhè lǐ cháng cháng guā fēng.",
+     "It’s often windy here."
+    ]
+   },
+   {
+    "id": "line-we-go-to-the-park-to-see-the-flowers-come-along",
+    "q": [
+     "那你们周末去哪儿？",
+     "nà nǐ men zhōu mò qù nǎr?",
+     "Where do you go on the weekend then?"
+    ],
+    "cue": "Invite them to see flowers in the park.",
+    "a": [
+     "我们去公园看花，你也来吧。",
+     "wǒ men qù gōng yuán kàn huā, nǐ yě lái ba.",
+     "We go to the park to see the flowers. Come along."
+    ]
+   }
+  ],
+  "choice": "",
+  "branch": []
+ }
+]

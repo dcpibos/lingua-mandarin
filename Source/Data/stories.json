@@ -1,0 +1,137 @@
+[
+ {
+  "id": "F100",
+  "title": "A late start",
+  "model": [
+   "今天我在家。现在八点了。我看书，你呢？",
+   "jīn tiān wǒ zài jiā. xiàn zài bā diǎn le. wǒ kàn shū, nǐ ne?",
+   "I'm at home today. It's eight now. I'm reading. And you?"
+  ],
+  "q": "What is the speaker doing?",
+  "opts": [
+   "Reading",
+   "Going out",
+   "Eating"
+  ]
+ },
+ {
+  "id": "F250",
+  "title": "A change of plan",
+  "model": [
+   "今天下雨了。我不去学校了。我在家听老师的课。",
+   "jīn tiān xià yǔ le. wǒ bú qù xué xiào le. wǒ zài jiā tīng lǎo shī de kè.",
+   "It's started raining. I'm no longer going to school today. I'm listening to the teacher's lesson at home."
+  ],
+  "q": "Where will the speaker study?",
+  "opts": [
+   "At home",
+   "At school",
+   "At the station"
+  ]
+ },
+ {
+  "id": "F500",
+  "title": "The red bag",
+  "model": [
+   "我在车站找到了一个红色的包。里面有一本书，没有钱。谁的包不见了？",
+   "wǒ zài chē zhàn zhǎo dào le yí ge hóng sè de bāo. lǐ miàn yǒu yì běn shū, méi yǒu qián. shéi de bāo bú jiàn le?",
+   "I found a red bag at the station. There's a book inside but no money. Who lost a bag?"
+  ],
+  "q": "What was inside?",
+  "opts": [
+   "A book",
+   "Cash",
+   "A phone"
+  ]
+ },
+ {
+  "id": "F750",
+  "title": "Two routes",
+  "model": [
+   "我想坐地铁去机场，但是地铁站太远了。朋友说可以开车送我。我们打算七点出发。",
+   "wǒ xiǎng zuò dì tiě qù jī chǎng, dàn shì dì tiě zhàn tài yuǎn le. péng you shuō kě yǐ kāi chē sòng wǒ. wǒ men dǎ suàn qī diǎn chū fā.",
+   "I wanted to take the subway to the airport but the station was too far away. A friend offered to drive me. We plan to leave at seven."
+  ],
+  "q": "Why change plans?",
+  "opts": [
+   "The station is far away",
+   "The airport is closed",
+   "The car broke down"
+  ]
+ },
+ {
+  "id": "F1000",
+  "title": "The last scene",
+  "model": [
+   "电影结束了。两个朋友从电影院走出来，在对面的酒吧门口看到了一个熟人。原来是他们以前的老师。",
+   "diàn yǐng jié shù le. liǎng ge péng you cóng diàn yǐng yuàn zǒu chū lái, zài duì miàn de jiǔ bā mén kǒu kàn dào le yí ge shú rén. yuán lái shì tā men yǐ qián de lǎo shī.",
+   "The film ended. Two friends came out of the cinema and saw someone they knew outside the bar opposite. It turned out to be their former teacher."
+  ],
+  "q": "Whom did they see?",
+  "opts": [
+   "Their former teacher",
+   "A police officer",
+   "An actor"
+  ]
+ },
+ {
+  "id": "H1",
+  "title": "Tea for three",
+  "model": [
+   "我家有三口人。爸爸喝茶，妈妈喝水。我也喝茶。",
+   "wǒ jiā yǒu sān kǒu rén. bà ba hē chá, mā ma hē shuǐ. wǒ yě hē chá.",
+   "There are three of us at home. Dad drinks tea, Mom drinks water. I drink tea too."
+  ],
+  "q": "How many people drink tea?",
+  "opts": [
+   "Two",
+   "One",
+   "Three"
+  ]
+ },
+ {
+  "id": "H2",
+  "title": "A birthday visit",
+  "model": [
+   "明天是姐姐的生日。我已经买了花，还想买一个蛋糕。商店快要关门了，我要快点儿走。",
+   "míng tiān shì jiě jie de shēng rì. wǒ yǐ jīng mǎi le huā, hái xiǎng mǎi yí ge dàn gāo. shāng diàn kuài yào guān mén le, wǒ yào kuài diǎnr zǒu.",
+   "Tomorrow is my sister's birthday. I've bought flowers and still want a cake. The shop's about to close. I need to hurry."
+  ],
+  "q": "What has already been bought?",
+  "opts": [
+   "Flowers",
+   "A cake",
+   "A train ticket"
+  ]
+ },
+ {
+  "id": "H3",
+  "title": "The new library",
+  "model": [
+   "以前小区没有图书馆，大家都坐车去市中心。去年这里建了一座新图书馆。现在我每天走五分钟就能到。",
+   "yǐ qián xiǎo qū méi yǒu tú shū guǎn, dà jiā dōu zuò chē qù shì zhōng xīn. qù nián zhè lǐ jiàn le yí zuò xīn tú shū guǎn. xiàn zài wǒ měi tiān zǒu wǔ fēn zhōng jiù néng dào.",
+   "Our neighborhood used to have no library. Everyone went downtown by car or bus. A new library was built here last year. Now I can walk there in five minutes every day."
+  ],
+  "q": "What changed last year?",
+  "opts": [
+   "A local library opened",
+   "A library closed",
+   "A bus route changed"
+  ]
+ },
+ {
+  "id": "B",
+  "title": "Read the figures",
+  "model": [
+   "这家公司的收入是两亿五千万元，利润是两千五百万元。客户想了解明年的成本。",
+   "zhè jiā gōng sī de shōu rù shì liǎng yì wǔ qiān wàn yuán, lì rùn shì liǎng qiān wǔ bǎi wàn yuán. kè hù xiǎng liǎo jiě míng nián de chéng běn.",
+   "Revenue is 250 million yuan and profit is 25 million. The client wants to understand next year's costs."
+  ],
+  "q": "How much is profit?",
+  "opts": [
+   "25 million yuan",
+   "250 million yuan",
+   "2.5 million yuan"
+  ]
+ }
+]
