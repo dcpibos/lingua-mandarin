@@ -1,0 +1,24 @@
+1|Read at home|我 晚上 在家 看 书|I read at home in the evening.|I / evening / at home / read / books|晚上我在家看书
+1|Swap the place|我 晚上 在学校 看 书|I read at school in the evening.|I / evening / at school / read / books|晚上我在学校看书
+1|Repair the location|我 在家 喝 茶|I drink tea at home.|I / at home / drink / tea||我喝在家茶
+1|Switch to a negative|我 晚上 不 在家 看书|I don’t read at home in the evening.|I / evening / not / at home / read|晚上我不在家看书
+1|Reply aloud|我 在家 学习|I study at home.|I / at home / study||你在哪儿学习？
+1|Make it yours|我 下午 在学校 喝茶|Say when and where you drink something.|I / afternoon / at school / drink tea|||I drink tea at school in the afternoon.
+2|A purpose|我 回家 睡觉|I go home to sleep.|I / go home / sleep
+2|Change the destination|我 坐飞机 去 北京|I fly to Beijing.|I / ride plane / go / Beijing
+2|Repair the tool phrase|我 用 筷子 吃饭|I eat with chopsticks.|I / use / chopsticks / eat||我吃用筷子饭
+2|Switch to tomorrow|我 明天 去银行 见客户|I’ll go to the bank to see a client tomorrow.|I / tomorrow / go to bank / see client|明天我去银行见客户
+2|Reply aloud|我 坐火车 去上海|I take the train to Shanghai.|I / ride train / go to Shanghai||你怎么去上海？
+2|Make it yours|我 去书店 买书|Say where you go and why.|I / go to bookstore / buy books|||I go to the bookstore to buy books.
+3|Give a reason|因为 下雨 所以 我没去|I didn’t go because it rained.|because / rain / so / I didn’t go|下雨所以我没去/因为下雨我没去
+3|Swap the reason|因为 我很忙 所以 我没去|I didn’t go because I was busy.|because / I am busy / so / I didn’t go|我很忙所以我没去
+3|Repair the link|如果 下雨 我 就 回家|If it rains, I’ll go home.|if / rain / I / then / go home|下雨我就回家|如果下雨所以我回家
+3|Switch the outcome|如果 下雨 我 就 不去|If it rains, I won’t go.|if / rain / I / then / won’t go|下雨我就不去
+3|Reply aloud|因为 我 生病了|Because I was ill.|because / I / got sick||你为什么没来？
+3|Make it yours|虽然 很忙 但是 我很开心|Describe a contrast about your day.|although / busy / but / I am happy|||Although I’m busy, I’m happy.
+4|Ongoing|他 正在 写 报告|He’s writing a report.|he / in progress / write / report|他在写报告
+4|Swap the object|他 正在 写 邮件|He’s writing an email.|he / in progress / write / email|他在写邮件
+4|Repair the aspect|他 写了 一份 报告|He wrote a report.|he / wrote / one copy / report||他了写一份报告
+4|Switch to a plan|他 明天 要 写报告|He’s going to write a report tomorrow.|he / tomorrow / intend / write report|明天他要写报告/他明天打算写报告
+4|Reply aloud|他 写完 报告 了|He’s finished the report.|he / finish writing / report / now||他写完报告了吗？
+4|Make it yours|我 去过 北京|Say somewhere you’ve been before.|I / have visited / Beijing|||I’ve been to Beijing.
