@@ -1,0 +1,40 @@
+#First introductions|Everyday
+你好！|Nǐ hǎo!|Hello!|Greet the speaker.|你好！|Nǐ hǎo!|Hello!
+你叫什么名字？|Nǐ jiào shénme míngzi?|What’s your name?|Say your name, then ask theirs.|我叫小安。你呢？|Wǒ jiào Xiǎo’ān. Nǐ ne?|I’m Xiao’an. And you?
+我叫小林。很高兴认识你！|Wǒ jiào Xiǎolín. Hěn gāoxìng rènshi nǐ!|I’m Xiaolin. Nice to meet you!|Say you’re pleased to meet them too.|我也很高兴认识你！|Wǒ yě hěn gāoxìng rènshi nǐ!|Nice to meet you too!
+#At university|Everyday
+你是学生吗？|Nǐ shì xuésheng ma?|Are you a student?|Say you’re a university student.|是，我是大学生。|Shì, wǒ shì dàxuéshēng.|Yes, I’m a university student.
+你学什么？|Nǐ xué shénme?|What do you study?|Say you study history and Chinese.|我学历史和汉语。|Wǒ xué lìshǐ hé Hànyǔ.|I study history and Chinese.
+你刚开始学汉语吗？|Nǐ gāng kāishǐ xué Hànyǔ ma?|Have you just started learning Chinese?|Say you’ve just started.|对，我刚开始学。|Duì, wǒ gāng kāishǐ xué.|Yes, I just started.
+#Where are you from?|Everyday
+你是哪国人？|Nǐ shì nǎ guó rén?|What country are you from?|Say you’re American.|我是美国人。|Wǒ shì Měiguó rén.|I’m American.
+你现在住在哪儿？|Nǐ xiànzài zhù zài nǎr?|Where do you live now?|Say you live in London.|我住在伦敦。|Wǒ zhù zài Lúndūn.|I live in London.
+你想去中国吗？|Nǐ xiǎng qù Zhōngguó ma?|Do you want to go to China?|Say you want to visit Shanghai.|我想去上海。|Wǒ xiǎng qù Shànghǎi.|I’d like to go to Shanghai.
+#A cup of tea|Everyday
+你想喝什么？|Nǐ xiǎng hē shénme?|What would you like to drink?|Ask for tea.|我想喝茶，谢谢。|Wǒ xiǎng hē chá, xièxie.|I’d like tea, thanks.
+热的还是冷的？|Rè de háishi lěng de?|Hot or cold?|Ask for hot tea and the price.|热的。多少钱？|Rè de. Duōshao qián?|Hot. How much is it?
+十块钱。|Shí kuài qián.|Ten yuan.|Ask for one cup.|好，我要一杯。|Hǎo, wǒ yào yì bēi.|OK, I’ll have one cup.
+#Finding the station|Everyday
+你去哪儿？|Nǐ qù nǎr?|Where are you going?|Say you’re going to the train station.|我去火车站。|Wǒ qù huǒchēzhàn.|I’m going to the train station.
+你知道怎么走吗？|Nǐ zhīdào zěnme zǒu ma?|Do you know the way?|Say no and ask if it’s far.|不知道，远吗？|Bù zhīdào, yuǎn ma?|I don’t know. Is it far?
+不远，就在前面。|Bù yuǎn, jiù zài qiánmiàn.|It’s close, just ahead.|Thank them and say goodbye.|谢谢你，再见！|Xièxie nǐ, zàijiàn!|Thank you. Goodbye!
+#Ask for a repeat|Everyday
+你听懂了吗？|Nǐ tīngdǒng le ma?|Did you understand?|Apologize and ask them to repeat it.|对不起，请再说一遍。|Duìbuqǐ, qǐng zài shuō yí biàn.|Sorry, please say it again.
+我说得太快了吗？|Wǒ shuō de tài kuài le ma?|Was I speaking too fast?|Ask them to speak a little slower.|请说慢一点儿。|Qǐng shuō màn yìdiǎnr.|Please speak a bit slower.
+现在呢？|Xiànzài ne?|How about now?|Say you understand now.|现在我听懂了，谢谢！|Xiànzài wǒ tīngdǒng le, xièxie!|Now I understand, thanks!
+#At a networking event|Business
+您好！您在哪儿工作？|Nín hǎo! Nín zài nǎr gōngzuò?|Hello! Where do you work?|Role-play an intern at a bank.|我在一家银行实习。|Wǒ zài yì jiā yínháng shíxí.|I’m interning at a bank.
+您对什么行业感兴趣？|Nín duì shénme hángyè gǎn xìngqù?|Which industry interests you?|Say you’re interested in software.|我对软件行业感兴趣。|Wǒ duì ruǎnjiàn hángyè gǎn xìngqù.|I’m interested in the software industry.
+我们公司做软件。|Wǒmen gōngsī zuò ruǎnjiàn.|Our company makes software.|Ask about their main customers.|你们的客户主要是谁？|Nǐmen de kèhù zhǔyào shì shéi?|Who are your main customers?
+#Schedule a meeting|Business
+明天有时间吗？|Míngtiān yǒu shíjiān ma?|Are you free tomorrow?|Say you’re free in the afternoon.|我下午有时间。|Wǒ xiàwǔ yǒu shíjiān.|I’m free in the afternoon.
+三点开会，可以吗？|Sān diǎn kāihuì, kěyǐ ma?|Can we meet at three?|Ask to change it to four.|能改到四点吗？|Néng gǎi dào sì diǎn ma?|Could we move it to four?
+可以，明天下午四点。|Kěyǐ, míngtiān xiàwǔ sì diǎn.|Sure, tomorrow at four in the afternoon.|Confirm the new time.|好，明天下午四点见！|Hǎo, míngtiān xiàwǔ sì diǎn jiàn!|Great, see you tomorrow at four!
+#Discuss a company|Business
+你想了解什么？|Nǐ xiǎng liǎojiě shénme?|What would you like to know?|Ask about last year’s revenue.|公司去年的收入是多少？|Gōngsī qùnián de shōurù shì duōshao?|What was the company’s revenue last year?
+两千万元人民币。|Liǎng qiān wàn yuán rénmínbì.|Twenty million yuan.|Ask about profit.|利润呢？|Lìrùn ne?|What about profit?
+两百万元。|Liǎng bǎi wàn yuán.|Two million yuan.|Confirm a ten percent profit margin.|利润率是百分之十，对吗？|Lìrùnlǜ shì bǎi fēn zhī shí, duì ma?|The profit margin is ten percent, right?
+#Clarify a deal price|Business
+我们想收购一家软件公司。|Wǒmen xiǎng shōugòu yì jiā ruǎnjiàn gōngsī.|We want to acquire a software company.|Ask the acquisition price.|收购价格是多少？|Shōugòu jiàgé shì duōshao?|What’s the acquisition price?
+两亿五千万。|Liǎng yì wǔ qiān wàn.|Two hundred and fifty million.|Ask if the amount is in US dollars.|是美元吗？|Shì Měiyuán ma?|Is that in US dollars?
+不是，是人民币。|Bú shì, shì rénmínbì.|No, it’s in yuan.|Confirm the price and currency.|两亿五千万元人民币，对吗？|Liǎng yì wǔ qiān wàn yuán rénmínbì, duì ma?|250 million yuan, right?
